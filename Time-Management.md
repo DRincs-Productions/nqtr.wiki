@@ -21,6 +21,8 @@ To set the time settings you need to set `TimeManager.settings`.
 For example, to set the time settings for a realistic time management:
 
 ```ts
+import { TimeManager } from '@drincs/nqtr';
+
 TimeManager.settings = {
     defaultTimeSpent: 1,
     maxDayHours: 24,
@@ -39,6 +41,8 @@ TimeManager.settings = {
 For example, to set the time settings for a time slot time management:
 
 ```ts
+import { TimeManager } from '@drincs/nqtr';
+
 TimeManager.settings = {
     defaultTimeSpent: 6,
     maxDayHours: 24,
@@ -57,6 +61,8 @@ TimeManager.settings = {
 For example, to set the time settings for a custom time management (for example, school time management):
 
 ```ts
+import { TimeManager } from '@drincs/nqtr';
+
 TimeManager.settings = {
     defaultTimeSpent: 1,
     maxDayHours: 14,
@@ -66,3 +72,70 @@ TimeManager.settings = {
     weekLength: 5,
 }
 ```
+
+## Current Time
+
+* For get the current hour you can use the `TimeManager.currentHour` property.
+* For get the current day you can use the `TimeManager.currentDay` property.
+
+## Increase day
+
+To move on to the next day you can use the `TimeManager.increaseDay()` function. This function has 2 parameters:
+
+* `newDayHour`: the hour at which the new day starts, if not specified it will be equal to 1.
+* `days`: the number of days to move forward, if not specified it will be equal to 1.
+
+My suggestion is to create functions to manage the transition from one day to the next, in order to insert your own logic.
+
+For example:
+
+```ts
+import { TimeManager } from '@drincs/nqtr';
+
+function sleep(wakeUpTime: number) {
+    TimeManager.increaseDay(wakeUpTime)
+}
+```
+
+## Increase hour
+
+To move on to the next hour you can use the `TimeManager.increaseHour()` function. This function has 1 parameters:
+
+* `hours`: the number of hours to move forward, if not specified it will be equal to `TimeManager.settings.defaultTimeSpent`.
+
+My suggestion is to create functions to manage the transition from one hour to the next, in order to insert your own logic.
+
+For example:
+
+```ts
+import { TimeManager } from '@drincs/nqtr';
+
+function wait() {
+    if (TimeManager.currentHour >= 23) {
+        // the player can't wait anymore
+    } else {
+        TimeManager.increaseHour()
+    }
+}
+```
+
+## Now is between
+
+To check if the [current time](#current-time) is between two times you can use the `TimeManager.nowIsBetween()` function. This function has 2 parameters:
+
+* `fromHour`: the starting hour. If the [current time](#current-time) is equal to this hour, the function will return true.
+* `toHour`: the ending hour.
+
+For example:
+
+```ts
+import { TimeManager } from '@drincs/nqtr';
+
+if (TimeManager.nowIsBetween(8, 12)) {
+    // ...
+}
+```
+
+## Is Weekend
+
+## Check of the day of the week
