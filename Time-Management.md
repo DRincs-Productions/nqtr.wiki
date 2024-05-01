@@ -78,6 +78,8 @@ TimeManager.settings = {
 * For get the current hour you can use the `TimeManager.currentHour` property.
 * For get the current day you can use the `TimeManager.currentDay` property.
 * For get the current time slots you can use the `TimeManager.currentTimeSlot` property. If the time slot is not defined, it will return 0 and print a warning.
+* For get the current week day number you can use the `TimeManager.currentWeekDayNumber` property. For example, if weekLength is 7 and the current day is 8, the current week day number will be 2.
+* For get the current day name you can use the `TimeManager.currentDayName` property. For example, if weekDaysNames is ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"] and the current day is 8, the current day name will be "Tuesday" (because )
 
 ## Increase day
 
@@ -141,4 +143,48 @@ if (TimeManager.nowIsBetween(8, 12)) {
 
 To check if the current day is a weekend you can use the `TimeManager.isWeekend` property.
 
-## Check of the day of the week
+## Block the spending time
+
+nqtr it doesn't manage the block of time spent, so you have to manage it yourself.
+
+My suggestion is add a [Pixi'VN flag](https://pixivn.readthedocs.io/en/latest/Flags.html) to block the time spent.
+
+For example:
+
+```ts
+import { TimeManager } from '@drincs/nqtr';
+import { getFlag, setFlag } from '@drincs/pixi-vn'
+
+function blockTimeSpent() {
+    setFlag('not_can_spend_time', true)
+}
+
+function unblockTimeSpent() {
+    setFlag('not_can_spend_time', false)
+}
+
+function increaseHour() {
+    if (getFlag('not_can_spend_time')) {
+        return
+    }
+
+    TimeManager.increaseHour()
+}
+```
+
+## Image that changes based on the time period
+
+To change the image based on the time period you can use the `TimeManager.currentTimeSlot` property.
+
+For example:
+
+```ts
+// react
+import { TimeManager } from '@drincs/nqtr';
+
+function changeBackground() {
+    return (
+        <img src={`background-${TimeManager.currentTimeSlot}.png`} />
+    )
+}
+```
