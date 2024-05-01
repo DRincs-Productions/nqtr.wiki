@@ -77,6 +77,7 @@ TimeManager.settings = {
 
 * For get the current hour you can use the `TimeManager.currentHour` property.
 * For get the current day you can use the `TimeManager.currentDay` property.
+* For get the current time slots you can use the `TimeManager.currentTimeSlot` property. If the time slot is not defined, it will return 0 and print a warning.
 
 ## Increase day
 
@@ -137,5 +138,7 @@ if (TimeManager.nowIsBetween(8, 12)) {
 ```
 
 ## Is Weekend
+
+To check if the current day is a weekend you can use the `TimeManager.isWeekend` property.
 
 ## Check of the day of the week
