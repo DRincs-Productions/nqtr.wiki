@@ -188,3 +188,7 @@ function changeBackground() {
     )
 }
 ```
+
+![Screenshot 2023-10-21 120727](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/b1a59377-0878-45ea-9a60-f429de0576b3)
+
+![Screenshot 2023-10-21 120807](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/9338dd31-4f03-4461-9e15-c89af0cbfb20)
