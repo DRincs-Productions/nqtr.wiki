@@ -42,11 +42,15 @@ saveRoom([mcRoom, bathroom, lounge]);
 The room have 2 types of activities:
 
 * `defaultActivities`: This list can't edited in runtime, but only by code (the room properties).
-* `activities`: This list can be edited in runtime. You can add or remove activities with the `addActivity()` and `removeActivity()` functions.
+* `activities`: This list can be edited in runtime. You can add or remove activities with the `RoomBaseModel.addActivity()` and `RoomBaseModel.removeActivity()` functions.
 
 ### Room routines
 
-You can use `getRoutine()` to get the current room routine.
+You can use `RoomBaseModel.getRoutine()` to get the current room routine.
+
+### Entrance room
+
+The entrance room is the first room that the player will see when enter in a location. You can set the `RoomBaseModel.isEntrance` property to `true` in the room properties. If a location has multiple entrance rooms, the first room that is added in the location will be the entrance room. If a location doesn't have an entrance room, the first room that is added in the location will be the entrance room.
 
 ## Locations
 
@@ -78,4 +82,69 @@ export const mcRoom = new RoomBaseModel('mc_room', home, {
 saveRoom([mcRoom, bathroom, lounge]);
 ```
 
+### Get rooms
+
+You can use `LocationBaseModel.getRooms()` to get the rooms of the location.
+
+### Get entrance room
+
+You can use `LocationBaseModel.getEntrance()` to get the entrance room of the location.
+
 ## Maps
+
+The maps are the collection of locations. The maps are part of the navigation system.
+For creating a map, you need to create a new instance of the `MapBaseModel` class.
+
+For create a new instance of `MapBaseModel` you need to pass:
+
+* `id`: the map id.
+* `props`: the map properties. The properties are:
+  * `name`: the map name.
+  * `renderImage`: the map image. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or an object to manage multiple image types. For example to have a image based on time.
+  * `neighboringMaps`: the neighboring maps that are available in this map. For example, if the player is in the current map and want to move to another map, the player can use the neighboring maps.
+  * `disabled`: whether is disabled. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
+  * `hidden`: whether is hidden. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
+
+### Best sites for creating map images
+
+* [cyberpunk map](https://maps.piggyback.com/cyberpunk-2077/maps/night-city)
+* [Hex Kit](https://cone.itch.io/hex-kit)
+* [Village Generator](https://watabou.itch.io/village-generator)
+* [Medieval Fantasy City Generator](https://watabou.itch.io/medieval-fantasy-city-generator)
+* [Tabletop RPG Map editor II](https://deepnight.itch.io/tabletop-rpg-map-editor)
+* [Neighbourhood Generator](https://watabou.itch.io/neighbourhood)
+* [Styling Wizard](https://mapstyle.withgoogle.com/)
+
+## Change Room
+
+The player can only move to another rooms. To move to another room you can use the `setCurrentRoom()` function. Automatically the location and the real map changed based on the room. This function has 1 parameters:
+
+* `room`: the room instance.
+
+```typescript
+setCurrentRoom(mcRoom);
+```
+
+## Get Current Room
+
+For get the current room you can use the `getCurrentRoom()` function.
+
+```typescript
+const currentRoom = getCurrentRoom();
+```
+
+## Get Current Location
+
+For get the current location you can use the `getCurrentLocation()` function.
+
+```typescript
+const currentLocation = getCurrentLocation();
+```
+
+## Get Current Map
+
+For get the current map you can use the `getCurrentMap()` function.
+
+```typescript
+const currentMap = getCurrentMap();
+```
