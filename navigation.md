@@ -28,7 +28,7 @@ For create a new instance of `RoomBaseModel` you need to pass:
   * `isEntrance`: whether is an entrance room, so when the player enters in the location, it will be the first room to be shown.
 
 ```typescript
-export const mcRoom = new RoomBaseModel('mc_room', mcHome, {
+export const mcRoom = new RoomBaseModel('mc_room', home, {
     name: "MC room",
     renderImage: 'https://images.com/myroom.webp',
     defaultActivities: [sleepActivity, studyActivity],
@@ -49,5 +49,33 @@ The room have 2 types of activities:
 You can use `getRoutine()` to get the current room routine.
 
 ## Locations
+
+The locations are the collection of rooms. The locations are part of a map.
+For creating a location, you need to create a new instance of the `LocationBaseModel` class.
+
+For create a new instance of `LocationBaseModel` you need to pass:
+
+* `id`: the location id.
+* `map`: the [map instance](#maps).
+* `props`: the location properties. The properties are:
+  * `name`: the location name.
+  * `disabled`: whether is disabled. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
+  * `hidden`: whether is hidden. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
+  * `renderIcon`: the location icon. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or a function to manage multiple icon types. For example to have a icon based on time.
+
+```typescript
+const home = new LocationBaseModel('home', map, {
+    name: "Home",
+    renderIcon: 'https://images.com/homeicon.webp',
+})
+
+export const mcRoom = new RoomBaseModel('mc_room', home, {
+    name: "MC room",
+    renderImage: 'https://images.com/myroom.webp',
+    defaultActivities: [sleepActivity, studyActivity],
+})
+
+saveRoom([mcRoom, bathroom, lounge]);
+```
 
 ## Maps
