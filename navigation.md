@@ -2,8 +2,16 @@
 
 For implementing the navigation, you need create [rooms](#rooms), [loocations](#locations) and [maps](#maps).
 
+The navigation system is designed in the following way:
+
+* The player is placed in a room
+* To be reachable, each room must be connected to a location and a map
+* The player, from the current room, can move to another room at the same location.
+* For move in another location the player need to use the map.
+
 ## Rooms
 
+The rooms are the places where the player can interact. The rooms are part of a location.
 For creating a room, you need to create a new instance of the `RoomBaseModel` class and add it into a game rooms dictionary, when the game is initialized.
 
 For create a new instance of `RoomBaseModel` you need to pass:
