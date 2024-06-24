@@ -16,7 +16,7 @@ For creating a room, you need to create a new instance of the `RoomBaseModel` cl
 
 For create a new instance of `RoomBaseModel` you need to pass:
 
-* `id`: the room id.
+* `id`: a unique identifier for the room. It is used to reference the room in the game (must be unique).
 * `location`: the [location instance](#locations).
 * `props`: the room properties. The properties are:
   * `name`: the room name.
@@ -59,7 +59,7 @@ For creating a location, you need to create a new instance of the `LocationBaseM
 
 For create a new instance of `LocationBaseModel` you need to pass:
 
-* `id`: the location id.
+* `id`: a unique identifier for the location. It is used to reference the location in the game (must be unique).
 * `map`: the [map instance](#maps).
 * `props`: the location properties. The properties are:
   * `name`: the location name.
@@ -97,7 +97,7 @@ For creating a map, you need to create a new instance of the `MapBaseModel` clas
 
 For create a new instance of `MapBaseModel` you need to pass:
 
-* `id`: the map id.
+* `id`: a unique identifier for the map. It is used to reference the map in the game (must be unique).
 * `props`: the map properties. The properties are:
   * `name`: the map name.
   * `renderImage`: the map image. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or an object to manage multiple image types. For example to have a image based on time.
