@@ -131,6 +131,8 @@ For get the current room you can use the `getCurrentRoom()` function.
 
 ```typescript
 const currentRoom = getCurrentRoom();
+// or if you have a custom room model
+const currentRoom = getCurrentRoom<MyRoomModel>();
 ```
 
 ## Get Current Location
@@ -139,6 +141,8 @@ For get the current location you can use the `getCurrentLocation()` function.
 
 ```typescript
 const currentLocation = getCurrentLocation();
+// or if you have a custom location model
+const currentLocation = getCurrentLocation<MyLocationModel>();
 ```
 
 ## Get Current Map
@@ -147,4 +151,23 @@ For get the current map you can use the `getCurrentMap()` function.
 
 ```typescript
 const currentMap = getCurrentMap();
+// or if you have a custom map model
+const currentMap = getCurrentMap<MyMapModel>();
+```
+
+## Extend Room Location Map
+
+It recommend creating a subclass of `RoomBaseModel`, `LocationBaseModel` or `MapBaseModel` to add new properties or methods to the class.
+
+For example, you can create a subclass `RoomBaseModel` to add a new property `color`:
+
+```typescript
+class RoomModel extends RoomBaseModel {
+    color: string;
+
+    constructor(id: string, location: LocationBaseModel, props: RoomProps) {
+        super(id, location, props);
+        this.color = props.color;
+    }
+}
 ```
