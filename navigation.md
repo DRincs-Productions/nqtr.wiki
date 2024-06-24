@@ -1,0 +1,45 @@
+# Navigation
+
+For implementing the navigation, you need create [rooms](#rooms), [loocations](#locations) and [maps](#maps).
+
+## Rooms
+
+For creating a room, you need to create a new instance of the `RoomBaseModel` class and add it into a game rooms dictionary, when the game is initialized.
+
+For create a new instance of `RoomBaseModel` you need to pass:
+
+* `id`: the room id.
+* `location`: the [location instance](#locations).
+* `props`: the room properties. The properties are:
+  * `name`: the room name.
+  * `renderImage`: the room image. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or an object to manage multiple image types. For example to have a image based on time.
+  * `defaultActivities`: the activities that are available in this room.
+  * `disabled`: whether is disabled. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
+  * `hidden`: whether is hidden. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
+  * `renderIcon`: the room icon. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or a function to manage multiple icon types. For example to have a icon based on time.
+  * `isEntrance`: whether is an entrance room, so when the player enters in the location, it will be the first room to be shown.
+
+```typescript
+export const mcRoom = new RoomBaseModel('mc_room', mcHome, {
+    name: "MC room",
+    renderImage: 'https://images.com/myroom.webp',
+    defaultActivities: [sleepActivity, studyActivity],
+})
+
+saveRoom([mcRoom, bathroom, lounge]);
+```
+
+### Room activities
+
+The room have 2 types of activities:
+
+* `defaultActivities`: This list can't edited in runtime, but only by code (the room properties).
+* `activities`: This list can be edited in runtime. You can add or remove activities with the `addActivity()` and `removeActivity()` functions.
+
+### Room routines
+
+You can use `getRoutine()` to get the current room routine.
+
+## Locations
+
+## Maps
