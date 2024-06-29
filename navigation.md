@@ -203,7 +203,7 @@ export default function RoomList() {
                 let image = renderImage({})
                 if (typeof image === "string") {
                     return (
-                        <NavigationRoundIconButton
+                        <IconButton
                             key={"room" + room.id}
                             disabled={disabled || selected}
                             selected={selected}
@@ -218,9 +218,8 @@ export default function RoomList() {
                             }}
                             ariaLabel={room.name}
                         >
-                            {image && <ImageSrc image={image ?? ""} />}
-                            {image && <ImageBackdrop />}
-                        </NavigationRoundIconButton>
+                            {image && <img src={image} />}
+                        </IconButton>
                     )
                 }
                 else if (isValidElement(image)) {
