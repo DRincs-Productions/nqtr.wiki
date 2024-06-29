@@ -20,11 +20,11 @@ For create a new instance of `RoomBaseModel` you need to pass:
 * `location`: the [location instance](#locations).
 * `props`: the room properties. The properties are:
   * `name`: the room name.
-  * `renderImage`: the room image. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or an object to manage multiple image types. For example to have a image based on time.
+  * `renderImage`: the room image. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/advanced/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or an object to manage multiple image types. For example to have a image based on time.
   * `defaultActivities`: the activities that are available in this room.
   * `disabled`: whether is disabled. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
   * `hidden`: whether is hidden. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
-  * `renderIcon`: the room icon. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or a function to manage multiple icon types. For example to have a icon based on time.
+  * `renderIcon`: the room icon. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/advanced/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or a function to manage multiple icon types. For example to have a icon based on time.
   * `isEntrance`: whether is an entrance room, so when the player enters in the location, it will be the first room to be shown.
 
 ```typescript
@@ -65,7 +65,7 @@ For create a new instance of `LocationBaseModel` you need to pass:
   * `name`: the location name.
   * `disabled`: whether is disabled. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
   * `hidden`: whether is hidden. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
-  * `renderIcon`: the location icon. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or a function to manage multiple icon types. For example to have a icon based on time.
+  * `renderIcon`: the location icon. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/advanced/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or a function to manage multiple icon types. For example to have a icon based on time.
 
 ```typescript
 const home = new LocationBaseModel('home', map, {
@@ -100,7 +100,7 @@ For create a new instance of `MapBaseModel` you need to pass:
 * `id`: the map id.
 * `props`: the map properties. The properties are:
   * `name`: the map name.
-  * `renderImage`: the map image. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or an object to manage multiple image types. For example to have a image based on time.
+  * `renderImage`: the map image. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/advanced/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or an object to manage multiple image types. For example to have a image based on time.
   * `neighboringMaps`: the neighboring maps that are available in this map. For example, if the player is in the current map and want to move to another map, the player can use the neighboring maps.
   * `disabled`: whether is disabled. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
   * `hidden`: whether is hidden. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
