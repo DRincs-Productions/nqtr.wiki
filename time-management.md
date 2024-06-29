@@ -192,3 +192,45 @@ function changeBackground() {
 ![Screenshot 2023-10-21 120727](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/b1a59377-0878-45ea-9a60-f429de0576b3)
 
 ![Screenshot 2023-10-21 120807](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/9338dd31-4f03-4461-9e15-c89af0cbfb20)
+
+## React Example
+
+```tsx
+export default function Time() {
+    const { t } = useTranslation(["translation"]);
+    const [hour, setHour] = useState(TimeManager.currentHour);
+
+    return (
+        <Stack
+            direction="column"
+            justifyContent="center"
+            alignItems="center"
+            spacing={0}
+        >
+            <Stack
+                direction="row"
+                justifyContent="center"
+                alignItems="center"
+                spacing={0}
+            >
+                <Typography>
+                    {hour > 9 ? `${hour}:00` : `0${hour}:00`}
+                </Typography>
+                <IconButton
+                    variant="soft"
+                    ariaLabel={t("wait")}
+                    onClick={() => {
+                        wait(1)
+                        setHour(TimeManager.currentHour)
+                    }}
+                >
+                    <AccessTimeIcon />
+                </IconButton>
+            </Stack>
+            <Typography>
+                {TimeManager.currentDayName ? t(TimeManager.currentDayName) : ""}
+            </Typography>
+        </Stack>
+    );
+}
+```
