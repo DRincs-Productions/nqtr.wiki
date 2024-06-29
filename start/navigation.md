@@ -20,11 +20,11 @@ For create a new instance of `RoomBaseModel` you need to pass:
 * `location`: the [location instance](#locations).
 * `props`: the room properties. The properties are:
   * `name`: the room name.
-  * `renderImage`: the room image. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or an object to manage multiple image types. For example to have a image based on time.
+  * `renderImage`: the room image. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/advanced/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or an object to manage multiple image types. For example to have a image based on time.
   * `defaultActivities`: the activities that are available in this room.
   * `disabled`: whether is disabled. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
   * `hidden`: whether is hidden. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
-  * `renderIcon`: the room icon. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or a function to manage multiple icon types. For example to have a icon based on time.
+  * `renderIcon`: the room icon. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/advanced/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or a function to manage multiple icon types. For example to have a icon based on time.
   * `isEntrance`: whether is an entrance room, so when the player enters in the location, it will be the first room to be shown.
 
 ```typescript
@@ -65,7 +65,7 @@ For create a new instance of `LocationBaseModel` you need to pass:
   * `name`: the location name.
   * `disabled`: whether is disabled. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
   * `hidden`: whether is hidden. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
-  * `renderIcon`: the location icon. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or a function to manage multiple icon types. For example to have a icon based on time.
+  * `renderIcon`: the location icon. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/advanced/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or a function to manage multiple icon types. For example to have a icon based on time.
 
 ```typescript
 const home = new LocationBaseModel('home', map, {
@@ -100,7 +100,7 @@ For create a new instance of `MapBaseModel` you need to pass:
 * `id`: a unique identifier for the map. It is used to reference the map in the game (must be unique).
 * `props`: the map properties. The properties are:
   * `name`: the map name.
-  * `renderImage`: the map image. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or an object to manage multiple image types. For example to have a image based on time.
+  * `renderImage`: the map image. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/advanced/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or an object to manage multiple image types. For example to have a image based on time.
   * `neighboringMaps`: the neighboring maps that are available in this map. For example, if the player is in the current map and want to move to another map, the player can use the neighboring maps.
   * `disabled`: whether is disabled. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
   * `hidden`: whether is hidden. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
@@ -169,5 +169,87 @@ class RoomModel extends RoomBaseModel {
         super(id, location, props);
         this.color = props.color;
     }
+}
+```
+
+## React Example
+
+```tsx
+export default function RoomList() {
+    const [{ currentLocation, currentRoom }, setCurrentNavigationData] = useState({
+        currentLocation: getCurrentLocation(),
+        currentRoom: getCurrentRoom(),
+    })
+
+    useEffect(() => {
+        let room = getCurrentRoom()
+        let location = getCurrenrLocation()
+
+        setCurrentNavigationData((prev) => ({
+            currentLocation: location || prev.currentLocation,
+            currentRoom: room || prev.currentRoom,
+        }))
+    }, [hour])
+
+    useEffect(() => {
+        if (currentRoom.renderImage) {
+            let backgroundImage = currentRoom.renderImage({})
+            let container = new CanvasContainer()
+            if (backgroundImage instanceof CanvasBase) {
+                container.addChild(backgroundImage)
+            }
+            if (typeof backgroundImage === 'string') {
+                let image = new CanvasImage()
+                image.imageLink = backgroundImage
+                image.load()
+                container.addChild(image)
+            }
+
+            GameWindowManager.addCanvasElement(BACKGROUND_ID, container)
+        }
+    }, [currentRoom])
+
+    return (
+        <Stack
+            direction="row"
+            justifyContent="center"
+            alignItems="flex-end"
+            spacing={0.5}
+        >
+            {currentLocation.getRooms().map((room) => {
+                let renderImage = room.renderIcon || room.renderImage
+                let disabled = room.disabled
+                let selected = room.id === currentRoom?.id
+                if (!renderImage) {
+                    return
+                }
+                let image = renderImage({})
+                if (typeof image === "string") {
+                    return (
+                        <IconButton
+                            key={"room" + room.id}
+                            disabled={disabled || selected}
+                            selected={selected}
+                            onClick={() => {
+                                if (!disabled) {
+                                    setCurrentRoom(room)
+                                    let r = getCurrentRoom()
+                                    if (r && r.id !== currentRoom.id) {
+                                        setCurrentNavigationData((prev) => ({ ...prev, currentRoom: r }))
+                                    }
+                                }
+                            }}
+                            ariaLabel={room.name}
+                        >
+                            {image && <img src={image} />}
+                        </IconButton>
+                    )
+                }
+                else if (isValidElement(image)) {
+                    return image
+                }
+            })}
+        </Stack>
+    );
 }
 ```

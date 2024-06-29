@@ -1,0 +1,13 @@
+{
+  "name": "nqtr-documentation",
+  "author": "DRincs Productions",
+  "private": false,
+  "devDependencies": {
+    "vitepress": "^1.2.3"
+  },
+  "scripts": {
+    "start": "vitepress dev",
+    "build": "vitepress build",
+    "preview": "vitepress preview"
+  }
+}
