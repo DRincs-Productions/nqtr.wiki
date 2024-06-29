@@ -148,3 +148,86 @@ For get the current map you can use the `getCurrentMap()` function.
 ```typescript
 const currentMap = getCurrentMap();
 ```
+
+## React Example
+
+```tsx
+export default function RoomList() {
+    const [{ currentLocation, currentRoom }, setCurrentNavigationData] = useState({
+        currentLocation: getCurrentLocation(),
+        currentRoom: getCurrentRoom(),
+    })
+
+    useEffect(() => {
+        let room = getCurrentRoom()
+        let location = getCurrenrLocation()
+
+        setCurrentNavigationData((prev) => ({
+            currentLocation: location || prev.currentLocation,
+            currentRoom: room || prev.currentRoom,
+        }))
+    }, [hour])
+
+    useEffect(() => {
+        if (currentRoom.renderImage) {
+            let backgroundImage = currentRoom.renderImage({})
+            let container = new CanvasContainer()
+            if (backgroundImage instanceof CanvasBase) {
+                container.addChild(backgroundImage)
+            }
+            if (typeof backgroundImage === 'string') {
+                let image = new CanvasImage()
+                image.imageLink = backgroundImage
+                image.load()
+                container.addChild(image)
+            }
+
+            GameWindowManager.addCanvasElement(BACKGROUND_ID, container)
+        }
+    }, [currentRoom])
+
+    return (
+        <Stack
+            direction="row"
+            justifyContent="center"
+            alignItems="flex-end"
+            spacing={0.5}
+        >
+            {currentLocation.getRooms().map((room) => {
+                let renderImage = room.renderIcon || room.renderImage
+                let disabled = room.disabled
+                let selected = room.id === currentRoom?.id
+                if (!renderImage) {
+                    return
+                }
+                let image = renderImage({})
+                if (typeof image === "string") {
+                    return (
+                        <NavigationRoundIconButton
+                            key={"room" + room.id}
+                            disabled={disabled || selected}
+                            selected={selected}
+                            onClick={() => {
+                                if (!disabled) {
+                                    setCurrentRoom(room)
+                                    let r = getCurrentRoom()
+                                    if (r && r.id !== currentRoom.id) {
+                                        setCurrentNavigationData((prev) => ({ ...prev, currentRoom: r }))
+                                    }
+                                }
+                            }}
+                            ariaLabel={room.name}
+                        >
+                            {image && <ImageSrc image={image ?? ""} />}
+                            {image && <ImageBackdrop />}
+                        </NavigationRoundIconButton>
+                    )
+                }
+                else if (isValidElement(image)) {
+                    return image
+                }
+            })}
+        </Stack>
+    );
+}
+```
