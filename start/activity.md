@@ -19,3 +19,21 @@ For create a new activity you can use the `newActivity()` function. This functio
 The result of the `newActivity()` is a instance that you can't edit in runtime.
 
 This instance must be added to rooms to be used. Read more about [Room activities](/navigation.md#room-activities).
+
+## Clear expired activities
+
+To improve system performance it is recommended to delete expired tasks every now and then. This can be done using the `clearExpiredActivities()` function.
+
+For example, you can use it in the `sleep` function:
+
+```ts
+export function sleep(newDayHour: number, props: OnStartEndStageQuest): boolean {
+    // ...
+    clearExpiredActivities()
+    return true
+}
+```
+
+## Get current activities
+
+To get the current activities you can use the `currentActivities()` function. This function get all the activities that are visible in the [current hour](/start/time-management.md#current-time) and [current room](/start/navigation.md#get-current-room).

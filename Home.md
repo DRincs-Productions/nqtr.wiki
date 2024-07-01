@@ -7,6 +7,7 @@
 
 * [Time Management](start/time-management)
 * [Navigation](start/navigation)
+* [Activity](start/activity)
 
 ## Advanced topics
 

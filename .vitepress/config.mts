@@ -26,6 +26,7 @@ export default defineConfig({
           items: [
             { text: 'Time Management', link: '/start/time-management' },
             { text: 'Navigation', link: '/start/navigation' },
+            { text: 'Activity', link: '/start/activity' },
           ]
         }
       ],
