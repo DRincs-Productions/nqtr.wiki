@@ -14,11 +14,11 @@ For create a new activity you can use the `newActivity()` function. This functio
   * `toDay`: the day when the activity ends. If the activity is ended yet, it will be deleted or hidden. If you set 3, the activity will be shown into days 1 and 2 and will be deleted or hidden from day 3.
   * `disabled`: whether is disabled. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
   * `hidden`: whether is hidden. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
-  * `renderIcon`: the activity icon. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or a function to manage multiple icon types. For example to have a icon based on time.
+  * `renderIcon`: the activity icon. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/advanced/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or a function to manage multiple icon types. For example to have a icon based on time.
 
 The result of the `newActivity()` is a instance that you can't edit in runtime.
 
-This instance must be added to rooms to be used. Read more about [Room activities](/navigation.md#room-activities).
+This instance must be added to rooms to be used. Read more about [Room activities](/start/navigation.md#room-activities).
 
 ## Clear expired activities
 
