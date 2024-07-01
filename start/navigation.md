@@ -46,7 +46,7 @@ The room have 2 types of [activities](/start/activity.md):
 
 ### Room routines
 
-You can use `RoomBaseModel.getRoutine()` to get the current room routine.
+You can use `RoomBaseModel.getRoutine()` to get the [current room routine](/start/routine.md).
 
 ### Entrance room
 
