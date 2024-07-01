@@ -39,7 +39,7 @@ saveRoom([mcRoom, bathroom, lounge]);
 
 ### Room activities
 
-The room have 2 types of activities:
+The room have 2 types of [activities](/start/activity.md):
 
 * `RoomBaseModel.defaultActivities`: This list can't edited in runtime, but only by code (the room properties).
 * `RoomBaseModel.activities`: This list can be edited in runtime. You can add or remove activities with the `RoomBaseModel.addActivity()` and `RoomBaseModel.removeActivity()` functions.
