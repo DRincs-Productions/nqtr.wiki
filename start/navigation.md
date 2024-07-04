@@ -101,9 +101,27 @@ For create a new instance of `MapBaseModel` you need to pass:
 * `props`: the map properties. The properties are:
   * `name`: the map name.
   * `renderImage`: the map image. It can be a string, an `JSX.Element`, [`GraphicItemInterface`](/advanced/graphic-item-interface.md) or a [`Pixi'VN Canvas Item`](https://pixi-vn.web.app/advanced/canvas-elements.html). Or an object to manage multiple image types. For example to have a image based on time.
-  * `neighboringMaps`: the neighboring maps that are available in this map. For example, if the player is in the current map and want to move to another map, the player can use the neighboring maps.
+  * `neighboringMaps`: the neighboring maps that are available in this map. For example, if the player is in the current map and want to move to another map, the player can use the neighboring maps. Read the [Overriding the Neighboring Maps Interface](#overriding-the-neighboring-maps-interface) section for more information.
   * `disabled`: whether is disabled. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
   * `hidden`: whether is hidden. You can also pass a [Pixi'VN flag name](https://pixi-vn.web.app/start/flags.html).
+
+### Overriding the Neighboring Maps Interface
+
+You can override the `NeighboringMapsInterface` to set required parameters for the neighboring maps.
+
+For example:
+
+```typescript
+// nqtr.types.ts
+declare module '@drincs/nqtr/dist/override' {
+    interface NeighboringMapsInterface {
+        "north": string,
+        "south": string,
+        "east": string,
+        "west": string,
+    }
+}
+```
 
 ### Best sites for creating map images
 
