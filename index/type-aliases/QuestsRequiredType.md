@@ -1,0 +1,27 @@
+[**@drincs/nqtr**](../../index.md)
+
+***
+
+[@drincs/nqtr](../../modules.md) / [index](../index.md) / QuestsRequiredType
+
+# Type Alias: QuestsRequiredType
+
+> **QuestsRequiredType** = `object`
+
+Defined in: [src/types/QuestsRequired.ts:3](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/types/QuestsRequired.ts#L3)
+
+## Properties
+
+### quest
+
+> **quest**: [`QuestInterface`](../interfaces/QuestInterface.md)
+
+Defined in: [src/types/QuestsRequired.ts:3](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/types/QuestsRequired.ts#L3)
+
+***
+
+### stageNumber
+
+> **stageNumber**: `number`
+
+Defined in: [src/types/QuestsRequired.ts:3](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/types/QuestsRequired.ts#L3)
