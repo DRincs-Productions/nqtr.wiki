@@ -6,7 +6,7 @@
 
 # Interface: VitePluginNqtrOptions
 
-Defined in: [src/vite/index.ts:61](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/vite/index.ts#L61)
+Defined in: [src/vite/index.ts:61](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/vite/index.ts#L61)
 
 Options for [vitePluginNqtr](../functions/vitePluginNqtr.md).
 
@@ -16,7 +16,7 @@ Options for [vitePluginNqtr](../functions/vitePluginNqtr.md).
 
 > `optional` **activities?**: `string` \| `string`[]
 
-Defined in: [src/vite/index.ts:69](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/vite/index.ts#L69)
+Defined in: [src/vite/index.ts:69](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/vite/index.ts#L69)
 
 Glob / path of module(s) whose side effects register activities via
 `RegisteredActivities.add(...)`.
@@ -37,7 +37,7 @@ Glob / path of module(s) whose side effects register activities via
 
 > `optional` **commitments?**: `string` \| `string`[]
 
-Defined in: [src/vite/index.ts:77](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/vite/index.ts#L77)
+Defined in: [src/vite/index.ts:77](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/vite/index.ts#L77)
 
 Glob / path of module(s) whose side effects register commitments via
 `RegisteredCommitments.add(...)`.
@@ -54,7 +54,7 @@ Glob / path of module(s) whose side effects register commitments via
 
 > `optional` **locations?**: `string` \| `string`[]
 
-Defined in: [src/vite/index.ts:85](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/vite/index.ts#L85)
+Defined in: [src/vite/index.ts:85](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/vite/index.ts#L85)
 
 Glob / path of module(s) whose side effects register locations via
 `RegisteredLocations.add(...)`.
@@ -71,7 +71,7 @@ Glob / path of module(s) whose side effects register locations via
 
 > `optional` **maps?**: `string` \| `string`[]
 
-Defined in: [src/vite/index.ts:93](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/vite/index.ts#L93)
+Defined in: [src/vite/index.ts:93](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/vite/index.ts#L93)
 
 Glob / path of module(s) whose side effects register maps via
 `RegisteredMaps.add(...)`.
@@ -88,7 +88,7 @@ Glob / path of module(s) whose side effects register maps via
 
 > `optional` **quests?**: `string` \| `string`[]
 
-Defined in: [src/vite/index.ts:102](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/vite/index.ts#L102)
+Defined in: [src/vite/index.ts:102](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/vite/index.ts#L102)
 
 Glob / path of module(s) whose side effects register quests via
 `RegisteredQuests.add(...)`.
@@ -109,7 +109,7 @@ Glob / path of module(s) whose side effects register quests via
 
 > `optional` **rooms?**: `string` \| `string`[]
 
-Defined in: [src/vite/index.ts:110](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/vite/index.ts#L110)
+Defined in: [src/vite/index.ts:110](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/vite/index.ts#L110)
 
 Glob / path of module(s) whose side effects register rooms via
 `RegisteredRooms.add(...)`.
@@ -126,7 +126,7 @@ Glob / path of module(s) whose side effects register rooms via
 
 > `optional` **typeFilePath?**: `string`
 
-Defined in: [src/vite/index.ts:132](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/vite/index.ts#L132)
+Defined in: [src/vite/index.ts:132](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/vite/index.ts#L132)
 
 Path to the auto-generated TypeScript file that contains both:
 - `as const` runtime arrays of all currently known entity IDs

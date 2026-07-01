@@ -8,7 +8,7 @@
 
 > **QuestsRequiredType** = `object`
 
-Defined in: [src/types/QuestsRequired.ts:3](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/types/QuestsRequired.ts#L3)
+Defined in: [src/types/QuestsRequired.ts:3](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/types/QuestsRequired.ts#L3)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [src/types/QuestsRequired.ts:3](https://github.com/DRincs-Production
 
 > **quest**: [`QuestInterface`](../interfaces/QuestInterface.md)
 
-Defined in: [src/types/QuestsRequired.ts:3](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/types/QuestsRequired.ts#L3)
+Defined in: [src/types/QuestsRequired.ts:3](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/types/QuestsRequired.ts#L3)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/types/QuestsRequired.ts:3](https://github.com/DRincs-Production
 
 > **stageNumber**: `number`
 
-Defined in: [src/types/QuestsRequired.ts:3](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/types/QuestsRequired.ts#L3)
+Defined in: [src/types/QuestsRequired.ts:3](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/types/QuestsRequired.ts#L3)

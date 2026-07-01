@@ -8,7 +8,7 @@
 
 > **add**(...`maps`): `void`
 
-Defined in: [src/registries/RegisteredMaps.ts:17](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/registries/RegisteredMaps.ts#L17)
+Defined in: [src/registries/RegisteredMaps.ts:17](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/registries/RegisteredMaps.ts#L17)
 
 Save a map in the registered maps. If the map already exists, it will be overwritten.
 

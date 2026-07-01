@@ -6,7 +6,7 @@
 
 # Class: ActivityStoredClass\<OnRunEventType\>
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:13](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/activity/ActivityStoredClass.ts#L13)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:13](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/activity/ActivityStoredClass.ts#L13)
 
 ## Extends
 
@@ -33,7 +33,7 @@ Defined in: [src/classes/activity/ActivityStoredClass.ts:13](https://github.com/
 
 > **new ActivityStoredClass**\<`OnRunEventType`\>(`id`, `_onRun`, `props`, `category?`): `ActivityStoredClass`\<`OnRunEventType`\>
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:17](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/activity/ActivityStoredClass.ts#L17)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:17](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/activity/ActivityStoredClass.ts#L17)
 
 #### Parameters
 
@@ -67,7 +67,7 @@ Defined in: [src/classes/activity/ActivityStoredClass.ts:17](https://github.com/
 
 > `protected` `readonly` **\_onRun**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<`OnRunEventType`\>
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:19](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/activity/ActivityStoredClass.ts#L19)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:19](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/activity/ActivityStoredClass.ts#L19)
 
 ***
 
@@ -95,7 +95,7 @@ Is id of the stored class. is unique for this class.
 
 > **get** **dateScheduling**(): [`DateSchedulingInterface`](../interfaces/DateSchedulingInterface.md) \| `undefined`
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:34](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/activity/ActivityStoredClass.ts#L34)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:34](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/activity/ActivityStoredClass.ts#L34)
 
 Used to schedule what date it will be added and removed.
 
@@ -115,7 +115,7 @@ Used to schedule what date it will be added and removed.
 
 > **get** **expired**(): `boolean`
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:48](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/activity/ActivityStoredClass.ts#L48)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:48](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/activity/ActivityStoredClass.ts#L48)
 
 Whether the activity/commitment is a deadline, so it will then be removed or hidden.
 
@@ -137,7 +137,7 @@ It **depends only on the date**, not the time. So if you set { dateScheduling: {
 
 > **get** **run**(): [`OnRunAsyncFunction`](../type-aliases/OnRunAsyncFunction.md)
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:41](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/activity/ActivityStoredClass.ts#L41)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:41](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/activity/ActivityStoredClass.ts#L41)
 
 The function that is called when the activity/commitment is runned.
 
@@ -157,7 +157,7 @@ The function that is called when the activity/commitment is runned.
 
 > **get** **timeSlot**(): [`TimeSchedulingInterface`](../interfaces/TimeSchedulingInterface.md) \| [`TimeSchedulingInterface`](../interfaces/TimeSchedulingInterface.md)[] \| `undefined`
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:29](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/activity/ActivityStoredClass.ts#L29)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:29](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/activity/ActivityStoredClass.ts#L29)
 
 Time slot in which activity/commitment will be active.
 
@@ -175,7 +175,7 @@ Time slot in which activity/commitment will be active.
 
 > `protected` **addTempHistoryItem**(): `void`
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:38](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/activity/ActivityStoredClass.ts#L38)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:38](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/activity/ActivityStoredClass.ts#L38)
 
 #### Returns
 
@@ -233,7 +233,7 @@ this.id
 
 > **isActive**(`options?`): `boolean`
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:55](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/activity/ActivityStoredClass.ts#L55)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:55](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/activity/ActivityStoredClass.ts#L55)
 
 Whether the activity/commitment is active, so it will be shown in the routine and can be runned.
 

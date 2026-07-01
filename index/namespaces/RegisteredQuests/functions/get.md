@@ -8,7 +8,7 @@
 
 > **get**(`id`): [`QuestInterface`](../../../interfaces/QuestInterface.md) \| `undefined`
 
-Defined in: [src/registries/RegisteredQuests.ts:31](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/registries/RegisteredQuests.ts#L31)
+Defined in: [src/registries/RegisteredQuests.ts:31](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/registries/RegisteredQuests.ts#L31)
 
 Get a quest by its id.
 

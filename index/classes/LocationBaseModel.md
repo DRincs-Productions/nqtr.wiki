@@ -6,7 +6,7 @@
 
 # Class: LocationBaseModel
 
-Defined in: [src/classes/navigation/LocationBaseModel.ts:16](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/LocationBaseModel.ts#L16)
+Defined in: [src/classes/navigation/LocationBaseModel.ts:16](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/LocationBaseModel.ts#L16)
 
 The base model of a location. I suggest you extend this class to create your own location model.
 
@@ -33,7 +33,7 @@ export const mcHome = new LocationBaseModel('mc_home', mainMap, {
 
 > **new LocationBaseModel**(`id`, `map`, `props?`): `LocationBaseModel`
 
-Defined in: [src/classes/navigation/LocationBaseModel.ts:25](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/LocationBaseModel.ts#L25)
+Defined in: [src/classes/navigation/LocationBaseModel.ts:25](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/LocationBaseModel.ts#L25)
 
 #### Parameters
 
@@ -89,7 +89,7 @@ Is id of the stored class. is unique for this class.
 
 > **get** **activities**(): [`ActivityInterface`](../interfaces/ActivityInterface.md)[]
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:176](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/NavigationAbstractClass.ts#L176)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:176](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/NavigationAbstractClass.ts#L176)
 
 The activities associated with this class, filtered based on their scheduling.
 
@@ -113,7 +113,7 @@ The activities associated with this class, filtered based on their scheduling.
 
 > **get** **activitiesIds**(): `string`[]
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:69](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/NavigationAbstractClass.ts#L69)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:69](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/NavigationAbstractClass.ts#L69)
 
 All the ids of the activities associated with this class. Compared to [activities](../interfaces/LocationInterface.md#activities), they are not filtered based on their scheduling.
 
@@ -137,7 +137,7 @@ All the ids of the activities associated with this class. Compared to [activitie
 
 > **get** **disabled**(): `boolean`
 
-Defined in: [src/classes/navigation/LocationBaseModel.ts:49](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/LocationBaseModel.ts#L49)
+Defined in: [src/classes/navigation/LocationBaseModel.ts:49](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/LocationBaseModel.ts#L49)
 
 Whether is disabled. If it is a string, it is a Pixi'VN flag name.
 
@@ -149,7 +149,7 @@ Whether is disabled. If it is a string, it is a Pixi'VN flag name.
 
 > **set** **disabled**(`value`): `void`
 
-Defined in: [src/classes/navigation/LocationBaseModel.ts:56](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/LocationBaseModel.ts#L56)
+Defined in: [src/classes/navigation/LocationBaseModel.ts:56](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/LocationBaseModel.ts#L56)
 
 ##### Parameters
 
@@ -169,7 +169,7 @@ Defined in: [src/classes/navigation/LocationBaseModel.ts:56](https://github.com/
 
 > **get** **hidden**(): `boolean`
 
-Defined in: [src/classes/navigation/LocationBaseModel.ts:64](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/LocationBaseModel.ts#L64)
+Defined in: [src/classes/navigation/LocationBaseModel.ts:64](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/LocationBaseModel.ts#L64)
 
 Whether is hidden. If it is a string, it is a Pixi'VN flag name.
 
@@ -181,7 +181,7 @@ Whether is hidden. If it is a string, it is a Pixi'VN flag name.
 
 > **set** **hidden**(`value`): `void`
 
-Defined in: [src/classes/navigation/LocationBaseModel.ts:71](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/LocationBaseModel.ts#L71)
+Defined in: [src/classes/navigation/LocationBaseModel.ts:71](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/LocationBaseModel.ts#L71)
 
 ##### Parameters
 
@@ -201,7 +201,7 @@ Defined in: [src/classes/navigation/LocationBaseModel.ts:71](https://github.com/
 
 > **get** **icon**(): `string` \| `undefined`
 
-Defined in: [src/classes/navigation/LocationBaseModel.ts:79](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/LocationBaseModel.ts#L79)
+Defined in: [src/classes/navigation/LocationBaseModel.ts:79](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/LocationBaseModel.ts#L79)
 
 The icon of the location.
 
@@ -217,7 +217,7 @@ The icon of the location.
 
 > **get** **map**(): [`MapInterface`](../interfaces/MapInterface.md)
 
-Defined in: [src/classes/navigation/LocationStoredClass.ts:22](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/LocationStoredClass.ts#L22)
+Defined in: [src/classes/navigation/LocationStoredClass.ts:22](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/LocationStoredClass.ts#L22)
 
 The map where the location is.
 
@@ -241,7 +241,7 @@ The map where the location is.
 
 > **get** **name**(): `string`
 
-Defined in: [src/classes/navigation/LocationBaseModel.ts:38](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/LocationBaseModel.ts#L38)
+Defined in: [src/classes/navigation/LocationBaseModel.ts:38](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/LocationBaseModel.ts#L38)
 
 The name of the location.
 If you set undefined, it will return the initial value of name.
@@ -254,7 +254,7 @@ If you set undefined, it will return the initial value of name.
 
 > **set** **name**(`value`): `void`
 
-Defined in: [src/classes/navigation/LocationBaseModel.ts:41](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/LocationBaseModel.ts#L41)
+Defined in: [src/classes/navigation/LocationBaseModel.ts:41](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/LocationBaseModel.ts#L41)
 
 ##### Parameters
 
@@ -274,7 +274,7 @@ Defined in: [src/classes/navigation/LocationBaseModel.ts:41](https://github.com/
 
 > **get** **rooms**(): [`RoomInterface`](../interfaces/RoomInterface.md)[]
 
-Defined in: [src/classes/navigation/LocationStoredClass.ts:26](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/LocationStoredClass.ts#L26)
+Defined in: [src/classes/navigation/LocationStoredClass.ts:26](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/LocationStoredClass.ts#L26)
 
 Get all rooms in the location.
 
@@ -298,7 +298,7 @@ The rooms in the location.
 
 > **addActivity**(`activity`, `options?`): `void`
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:72](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/NavigationAbstractClass.ts#L72)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:72](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/NavigationAbstractClass.ts#L72)
 
 Connects the activity to the class.
 
@@ -332,7 +332,7 @@ The activity to connect to the class.
 
 > **clearExpiredActivities**(): `void`
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:149](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/NavigationAbstractClass.ts#L149)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:149](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/NavigationAbstractClass.ts#L149)
 
 Removes the useless activities.
 
@@ -430,7 +430,7 @@ Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:37
 
 > **removeActivity**(`activity`): `void`
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:134](https://github.com/DRincs-Productions/nqtr/blob/f2d2ed701aeacb4d7e28b0deea9854d199e49a6a/src/classes/navigation/NavigationAbstractClass.ts#L134)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:134](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/classes/navigation/NavigationAbstractClass.ts#L134)
 
 Disconnects the activity from the class.
 
