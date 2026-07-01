@@ -6,7 +6,7 @@
 
 # Interface: StageInterface
 
-Defined in: [src/interface/quest/StageInterface.ts:5](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/StageInterface.ts#L5)
+Defined in: [src/interface/quest/StageInterface.ts:5](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/StageInterface.ts#L5)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/interface/quest/StageInterface.ts:5](https://github.com/DRincs-
 
 > `readonly` **canStart**: `boolean`
 
-Defined in: [src/interface/quest/StageInterface.ts:72](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/StageInterface.ts#L72)
+Defined in: [src/interface/quest/StageInterface.ts:72](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/StageInterface.ts#L72)
 
 Check if the stage can start.
 
@@ -45,7 +45,7 @@ export default class Stage extends StageStoredClass {
 
 > **completed**: `boolean`
 
-Defined in: [src/interface/quest/StageInterface.ts:46](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/StageInterface.ts#L46)
+Defined in: [src/interface/quest/StageInterface.ts:46](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/StageInterface.ts#L46)
 
 Check if the flag and goals are completed.
 You can force the completion of the stage by setting the completed property to true.
@@ -82,7 +82,7 @@ export default class Stage extends StageStoredClass {
 
 > `readonly` **deltaDateRequired**: `number`
 
-Defined in: [src/interface/quest/StageInterface.ts:82](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/StageInterface.ts#L82)
+Defined in: [src/interface/quest/StageInterface.ts:82](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/StageInterface.ts#L82)
 
 The number of day/date required to start the stage.
 
@@ -96,7 +96,7 @@ The number of day/date required to start the stage.
 
 > `readonly` **id**: `string`
 
-Defined in: [src/interface/quest/StageInterface.ts:11](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/StageInterface.ts#L11)
+Defined in: [src/interface/quest/StageInterface.ts:11](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/StageInterface.ts#L11)
 
 The id of the stage.
 
@@ -110,7 +110,7 @@ The id of the stage.
 
 > `readonly` `optional` **onEnd?**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<`StageInterface`\>
 
-Defined in: [src/interface/quest/StageInterface.ts:20](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/StageInterface.ts#L20)
+Defined in: [src/interface/quest/StageInterface.ts:20](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/StageInterface.ts#L20)
 
 The function that will be called when the stage ends.
 
@@ -124,7 +124,7 @@ The function that will be called when the stage ends.
 
 > `readonly` `optional` **onStart?**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<`StageInterface`\>
 
-Defined in: [src/interface/quest/StageInterface.ts:15](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/StageInterface.ts#L15)
+Defined in: [src/interface/quest/StageInterface.ts:15](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/StageInterface.ts#L15)
 
 The function that will be called when the stage starts.
 
@@ -138,7 +138,7 @@ The function that will be called when the stage starts.
 
 > `readonly` **questsRequired**: [`QuestsRequiredType`](../type-aliases/QuestsRequiredType.md)[]
 
-Defined in: [src/interface/quest/StageInterface.ts:87](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/StageInterface.ts#L87)
+Defined in: [src/interface/quest/StageInterface.ts:87](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/StageInterface.ts#L87)
 
 The list of quests required to start the stage.
 
@@ -152,7 +152,7 @@ The list of quests required to start the stage.
 
 > `readonly` `optional` **startDate?**: `number`
 
-Defined in: [src/interface/quest/StageInterface.ts:56](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/StageInterface.ts#L56)
+Defined in: [src/interface/quest/StageInterface.ts:56](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/StageInterface.ts#L56)
 
 The date when the stage starts.
 
@@ -166,7 +166,7 @@ The date when the stage starts.
 
 > **started**: `boolean`
 
-Defined in: [src/interface/quest/StageInterface.ts:51](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/StageInterface.ts#L51)
+Defined in: [src/interface/quest/StageInterface.ts:51](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/StageInterface.ts#L51)
 
 If the stage is started.
 
@@ -180,7 +180,7 @@ If the stage is started.
 
 > **start**(`props`): `Promise`\<`void`\>
 
-Defined in: [src/interface/quest/StageInterface.ts:77](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/StageInterface.ts#L77)
+Defined in: [src/interface/quest/StageInterface.ts:77](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/StageInterface.ts#L77)
 
 The function that will be called when the stage starts.
 

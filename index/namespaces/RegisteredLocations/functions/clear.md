@@ -8,7 +8,7 @@
 
 > **clear**(): `void`
 
-Defined in: [src/registries/RegisteredLocations.ts:67](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/registries/RegisteredLocations.ts#L67)
+Defined in: [src/registries/RegisteredLocations.ts:67](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/registries/RegisteredLocations.ts#L67)
 
 Remove all registered locations.
 Primarily used by the Vite plugin to reset state between hot-module reloads.

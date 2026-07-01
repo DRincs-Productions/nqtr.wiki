@@ -6,7 +6,7 @@
 
 # Interface: ActivityProps
 
-Defined in: [src/interface/activity/ActivityProps.ts:4](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/activity/ActivityProps.ts#L4)
+Defined in: [src/interface/activity/ActivityProps.ts:4](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/activity/ActivityProps.ts#L4)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/interface/activity/ActivityProps.ts:4](https://github.com/DRinc
 
 > `optional` **dateScheduling?**: [`DateSchedulingInterface`](DateSchedulingInterface.md)
 
-Defined in: [src/interface/activity/ActivityProps.ts:17](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/activity/ActivityProps.ts#L17)
+Defined in: [src/interface/activity/ActivityProps.ts:17](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/activity/ActivityProps.ts#L17)
 
 Used to schedule what date it will be added and removed.
 
@@ -24,7 +24,7 @@ Used to schedule what date it will be added and removed.
 
 > `optional` **disabled?**: `string` \| `boolean`
 
-Defined in: [src/interface/activity/ActivityProps.ts:22](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/activity/ActivityProps.ts#L22)
+Defined in: [src/interface/activity/ActivityProps.ts:22](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/activity/ActivityProps.ts#L22)
 
 Whether is disabled. You can also pass a Pixi'VN flag name.
 
@@ -40,7 +40,7 @@ false
 
 > `optional` **hidden?**: `string` \| `boolean`
 
-Defined in: [src/interface/activity/ActivityProps.ts:27](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/activity/ActivityProps.ts#L27)
+Defined in: [src/interface/activity/ActivityProps.ts:27](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/activity/ActivityProps.ts#L27)
 
 Whether is hidden. You can also pass a Pixi'VN flag name.
 
@@ -56,7 +56,7 @@ false
 
 > `optional` **name?**: `string`
 
-Defined in: [src/interface/activity/ActivityProps.ts:9](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/activity/ActivityProps.ts#L9)
+Defined in: [src/interface/activity/ActivityProps.ts:9](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/activity/ActivityProps.ts#L9)
 
 The name
 
@@ -72,7 +72,7 @@ The name
 
 > `optional` **renderIcon?**: `string`
 
-Defined in: [src/interface/activity/ActivityProps.ts:32](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/activity/ActivityProps.ts#L32)
+Defined in: [src/interface/activity/ActivityProps.ts:32](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/activity/ActivityProps.ts#L32)
 
 The icon of the activity.
 
@@ -88,6 +88,6 @@ undefined
 
 > `optional` **timeSlot?**: [`TimeSchedulingInterface`](TimeSchedulingInterface.md)
 
-Defined in: [src/interface/activity/ActivityProps.ts:13](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/activity/ActivityProps.ts#L13)
+Defined in: [src/interface/activity/ActivityProps.ts:13](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/activity/ActivityProps.ts#L13)
 
 Time slot in which activity/commitment will be active.

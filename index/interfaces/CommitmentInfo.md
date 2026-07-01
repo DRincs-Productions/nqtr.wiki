@@ -6,7 +6,7 @@
 
 # Interface: CommitmentInfo
 
-Defined in: [src/interface/activity/CommitmentInfo.ts:3](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/activity/CommitmentInfo.ts#L3)
+Defined in: [src/interface/activity/CommitmentInfo.ts:3](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/activity/CommitmentInfo.ts#L3)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/interface/activity/CommitmentInfo.ts:3](https://github.com/DRin
 
 > **commitment**: [`CommitmentInterface`](CommitmentInterface.md)
 
-Defined in: [src/interface/activity/CommitmentInfo.ts:4](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/activity/CommitmentInfo.ts#L4)
+Defined in: [src/interface/activity/CommitmentInfo.ts:4](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/activity/CommitmentInfo.ts#L4)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [src/interface/activity/CommitmentInfo.ts:4](https://github.com/DRin
 
 > **roomId**: `string`
 
-Defined in: [src/interface/activity/CommitmentInfo.ts:5](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/activity/CommitmentInfo.ts#L5)
+Defined in: [src/interface/activity/CommitmentInfo.ts:5](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/activity/CommitmentInfo.ts#L5)

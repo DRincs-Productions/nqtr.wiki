@@ -6,7 +6,7 @@
 
 # Interface: QuestProps
 
-Defined in: [src/interface/quest/QuestProps.ts:4](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/QuestProps.ts#L4)
+Defined in: [src/interface/quest/QuestProps.ts:4](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/QuestProps.ts#L4)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/interface/quest/QuestProps.ts:4](https://github.com/DRincs-Prod
 
 > `optional` **description?**: `string`
 
-Defined in: [src/interface/quest/QuestProps.ts:14](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/QuestProps.ts#L14)
+Defined in: [src/interface/quest/QuestProps.ts:14](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/QuestProps.ts#L14)
 
 The description of the quest.
 
@@ -30,7 +30,7 @@ The description of the quest.
 
 > `optional` **icon?**: `string`
 
-Defined in: [src/interface/quest/QuestProps.ts:19](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/QuestProps.ts#L19)
+Defined in: [src/interface/quest/QuestProps.ts:19](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/QuestProps.ts#L19)
 
 The icon of the quest.
 
@@ -46,7 +46,7 @@ undefined
 
 > `optional` **image?**: `string`
 
-Defined in: [src/interface/quest/QuestProps.ts:23](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/QuestProps.ts#L23)
+Defined in: [src/interface/quest/QuestProps.ts:23](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/QuestProps.ts#L23)
 
 The image of the quest.
 
@@ -56,7 +56,7 @@ The image of the quest.
 
 > `optional` **inDevelopment?**: `boolean`
 
-Defined in: [src/interface/quest/QuestProps.ts:28](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/QuestProps.ts#L28)
+Defined in: [src/interface/quest/QuestProps.ts:28](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/QuestProps.ts#L28)
 
 If the quest is in development.
 
@@ -72,7 +72,7 @@ false
 
 > `optional` **name?**: `string`
 
-Defined in: [src/interface/quest/QuestProps.ts:9](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/QuestProps.ts#L9)
+Defined in: [src/interface/quest/QuestProps.ts:9](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/QuestProps.ts#L9)
 
 The name of the quest.
 
@@ -88,7 +88,7 @@ The name of the quest.
 
 > `optional` **onContinue?**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`QuestInterface`](QuestInterface.md)\>
 
-Defined in: [src/interface/quest/QuestProps.ts:40](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/QuestProps.ts#L40)
+Defined in: [src/interface/quest/QuestProps.ts:40](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/QuestProps.ts#L40)
 
 The function that will be executed when a stage end in the quest.
 
@@ -98,7 +98,7 @@ The function that will be executed when a stage end in the quest.
 
 > `optional` **onNextStage?**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`QuestInterface`](QuestInterface.md)\>
 
-Defined in: [src/interface/quest/QuestProps.ts:36](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/QuestProps.ts#L36)
+Defined in: [src/interface/quest/QuestProps.ts:36](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/QuestProps.ts#L36)
 
 #### Deprecated
 
@@ -110,6 +110,6 @@ Use [onContinue](#oncontinue) instead. The function that will be executed when a
 
 > `optional` **onStart?**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`QuestInterface`](QuestInterface.md)\>
 
-Defined in: [src/interface/quest/QuestProps.ts:32](https://github.com/DRincs-Productions/nqtr/blob/1ab67609ab98d96c6ed59b707aefe6f355297cb6/src/interface/quest/QuestProps.ts#L32)
+Defined in: [src/interface/quest/QuestProps.ts:32](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/interface/quest/QuestProps.ts#L32)
 
 The function that will be executed when the quest starts.
