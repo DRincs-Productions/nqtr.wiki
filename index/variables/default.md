@@ -8,7 +8,7 @@
 
 > `const` **default**: `object`
 
-Defined in: [src/index.ts:20](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/index.ts#L20)
+Defined in: [src/index.ts:20](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/index.ts#L20)
 
 ## Type Declaration
 

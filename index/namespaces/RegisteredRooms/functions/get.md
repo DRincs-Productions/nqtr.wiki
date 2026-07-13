@@ -8,7 +8,7 @@
 
 > **get**(`id`): [`RoomInterface`](../../../interfaces/RoomInterface.md) \| `undefined`
 
-Defined in: [src/registries/RegisteredRooms.ts:41](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/registries/RegisteredRooms.ts#L41)
+Defined in: [src/registries/RegisteredRooms.ts:41](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/registries/RegisteredRooms.ts#L41)
 
 Get a room by its id.
 

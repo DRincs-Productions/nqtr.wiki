@@ -8,7 +8,7 @@
 
 > **values**(): [`MapInterface`](../../../interfaces/MapInterface.md)[]
 
-Defined in: [src/registries/RegisteredMaps.ts:50](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/registries/RegisteredMaps.ts#L50)
+Defined in: [src/registries/RegisteredMaps.ts:50](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/registries/RegisteredMaps.ts#L50)
 
 Get a list of all maps registered.
 

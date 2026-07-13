@@ -6,7 +6,7 @@
 
 # Class: RoomBaseModel
 
-Defined in: [src/classes/navigation/RoomBaseModel.ts:19](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomBaseModel.ts#L19)
+Defined in: [src/classes/navigation/RoomBaseModel.ts:19](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomBaseModel.ts#L19)
 
 The base model of a room. I suggest you extend this class to create your own room model.
 **You must use the [RegisteredRooms.add](../namespaces/RegisteredRooms/functions/add.md) function to save the room in the registered rooms.**
@@ -32,7 +32,7 @@ RegisteredRooms.add(mcRoom)
 
 > **new RoomBaseModel**(`id`, `location`, `props?`): `RoomBaseModel`
 
-Defined in: [src/classes/navigation/RoomBaseModel.ts:25](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomBaseModel.ts#L25)
+Defined in: [src/classes/navigation/RoomBaseModel.ts:25](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomBaseModel.ts#L25)
 
 #### Parameters
 
@@ -84,7 +84,7 @@ Is id of the stored class. is unique for this class.
 
 > **get** **activities**(): [`ActivityInterface`](../interfaces/ActivityInterface.md)[]
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:176](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/NavigationAbstractClass.ts#L176)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:176](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/NavigationAbstractClass.ts#L176)
 
 The activities associated with this class, filtered based on their scheduling.
 
@@ -104,7 +104,7 @@ The activities associated with this class, filtered based on their scheduling.
 
 > **get** **activitiesIds**(): `string`[]
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:69](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/NavigationAbstractClass.ts#L69)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:69](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/NavigationAbstractClass.ts#L69)
 
 All the ids of the activities associated with this class. Compared to [activities](../interfaces/LocationInterface.md#activities), they are not filtered based on their scheduling.
 
@@ -124,7 +124,7 @@ All the ids of the activities associated with this class. Compared to [activitie
 
 > **get** **automaticFunctions**(): [`OnRunAsyncFunction`](../type-aliases/OnRunAsyncFunction.md)[]
 
-Defined in: [src/classes/navigation/RoomStoredClass.ts:103](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomStoredClass.ts#L103)
+Defined in: [src/classes/navigation/RoomStoredClass.ts:103](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomStoredClass.ts#L103)
 
 Get the functions that will be executed when the room is visited.
 
@@ -144,7 +144,7 @@ Get the functions that will be executed when the room is visited.
 
 > **get** **characters**(): `CharacterInterface`[]
 
-Defined in: [src/classes/navigation/RoomStoredClass.ts:96](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomStoredClass.ts#L96)
+Defined in: [src/classes/navigation/RoomStoredClass.ts:96](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomStoredClass.ts#L96)
 
 Get the characters in the room.
 
@@ -164,7 +164,7 @@ Get the characters in the room.
 
 > **get** **disabled**(): `boolean`
 
-Defined in: [src/classes/navigation/RoomBaseModel.ts:61](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomBaseModel.ts#L61)
+Defined in: [src/classes/navigation/RoomBaseModel.ts:61](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomBaseModel.ts#L61)
 
 Whether is disabled. If it is a string, it is a Pixi'VN flag name.
 
@@ -176,7 +176,7 @@ Whether is disabled. If it is a string, it is a Pixi'VN flag name.
 
 > **set** **disabled**(`value`): `void`
 
-Defined in: [src/classes/navigation/RoomBaseModel.ts:68](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomBaseModel.ts#L68)
+Defined in: [src/classes/navigation/RoomBaseModel.ts:68](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomBaseModel.ts#L68)
 
 ##### Parameters
 
@@ -196,7 +196,7 @@ Defined in: [src/classes/navigation/RoomBaseModel.ts:68](https://github.com/DRin
 
 > **get** **hidden**(): `boolean`
 
-Defined in: [src/classes/navigation/RoomBaseModel.ts:76](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomBaseModel.ts#L76)
+Defined in: [src/classes/navigation/RoomBaseModel.ts:76](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomBaseModel.ts#L76)
 
 Whether is hidden. If it is a string, it is a Pixi'VN flag name.
 
@@ -208,7 +208,7 @@ Whether is hidden. If it is a string, it is a Pixi'VN flag name.
 
 > **set** **hidden**(`value`): `void`
 
-Defined in: [src/classes/navigation/RoomBaseModel.ts:83](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomBaseModel.ts#L83)
+Defined in: [src/classes/navigation/RoomBaseModel.ts:83](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomBaseModel.ts#L83)
 
 ##### Parameters
 
@@ -228,7 +228,7 @@ Defined in: [src/classes/navigation/RoomBaseModel.ts:83](https://github.com/DRin
 
 > **get** **icon**(): `string` \| `undefined`
 
-Defined in: [src/classes/navigation/RoomBaseModel.ts:91](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomBaseModel.ts#L91)
+Defined in: [src/classes/navigation/RoomBaseModel.ts:91](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomBaseModel.ts#L91)
 
 The function for rendering the icon of the room.
 
@@ -244,7 +244,7 @@ The function for rendering the icon of the room.
 
 > **get** **image**(): `string` \| `undefined`
 
-Defined in: [src/classes/navigation/RoomBaseModel.ts:53](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomBaseModel.ts#L53)
+Defined in: [src/classes/navigation/RoomBaseModel.ts:53](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomBaseModel.ts#L53)
 
 The image of the room.
 
@@ -260,7 +260,7 @@ The image of the room.
 
 > **get** **location**(): [`LocationInterface`](../interfaces/LocationInterface.md)
 
-Defined in: [src/classes/navigation/RoomStoredClass.ts:92](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomStoredClass.ts#L92)
+Defined in: [src/classes/navigation/RoomStoredClass.ts:92](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomStoredClass.ts#L92)
 
 The location where the room is.
 
@@ -280,7 +280,7 @@ The location where the room is.
 
 > **get** **name**(): `string`
 
-Defined in: [src/classes/navigation/RoomBaseModel.ts:42](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomBaseModel.ts#L42)
+Defined in: [src/classes/navigation/RoomBaseModel.ts:42](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomBaseModel.ts#L42)
 
 The name.
 If you set undefined, it will return the initial value of name.
@@ -293,7 +293,7 @@ If you set undefined, it will return the initial value of name.
 
 > **set** **name**(`value`): `void`
 
-Defined in: [src/classes/navigation/RoomBaseModel.ts:45](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomBaseModel.ts#L45)
+Defined in: [src/classes/navigation/RoomBaseModel.ts:45](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomBaseModel.ts#L45)
 
 ##### Parameters
 
@@ -313,7 +313,7 @@ Defined in: [src/classes/navigation/RoomBaseModel.ts:45](https://github.com/DRin
 
 > **get** **routine**(): [`CommitmentInterface`](../interfaces/CommitmentInterface.md)[]
 
-Defined in: [src/classes/navigation/RoomStoredClass.ts:48](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomStoredClass.ts#L48)
+Defined in: [src/classes/navigation/RoomStoredClass.ts:48](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomStoredClass.ts#L48)
 
 Get the character commitments of the room.
 
@@ -331,7 +331,7 @@ Get the character commitments of the room.
 
 > **addActivity**(`activity`, `options?`): `void`
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:72](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/NavigationAbstractClass.ts#L72)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:72](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/NavigationAbstractClass.ts#L72)
 
 Connects the activity to the class.
 
@@ -361,7 +361,7 @@ The activity to connect to the class.
 
 > **addCommitment**(`commitment`, `options?`): `void`
 
-Defined in: [src/classes/navigation/RoomStoredClass.ts:51](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomStoredClass.ts#L51)
+Defined in: [src/classes/navigation/RoomStoredClass.ts:51](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomStoredClass.ts#L51)
 
 Connects the commitment to the class.
 
@@ -391,7 +391,7 @@ The commitment to connect to the class.
 
 > **clearExpiredActivities**(): `void`
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:149](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/NavigationAbstractClass.ts#L149)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:149](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/NavigationAbstractClass.ts#L149)
 
 Removes the useless activities.
 
@@ -477,7 +477,7 @@ Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:37
 
 > **removeActivity**(`activity`): `void`
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:134](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/NavigationAbstractClass.ts#L134)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:134](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/NavigationAbstractClass.ts#L134)
 
 Disconnects the activity from the class.
 
@@ -503,7 +503,7 @@ The activity to disconnect from the class.
 
 > **removeCommitment**(`commitment`): `void`
 
-Defined in: [src/classes/navigation/RoomStoredClass.ts:88](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/classes/navigation/RoomStoredClass.ts#L88)
+Defined in: [src/classes/navigation/RoomStoredClass.ts:88](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/classes/navigation/RoomStoredClass.ts#L88)
 
 Disconnects the commitment from the class.
 

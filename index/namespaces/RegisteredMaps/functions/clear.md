@@ -8,7 +8,7 @@
 
 > **clear**(): `void`
 
-Defined in: [src/registries/RegisteredMaps.ts:67](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/registries/RegisteredMaps.ts#L67)
+Defined in: [src/registries/RegisteredMaps.ts:67](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/registries/RegisteredMaps.ts#L67)
 
 Remove all registered maps.
 Primarily used by the Vite plugin to reset state between hot-module reloads.

@@ -8,7 +8,7 @@
 
 > **nqtrHandler**(`options?`): `void`
 
-Defined in: [src/ink/nqtrHandler.ts:467](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/ink/nqtrHandler.ts#L467)
+Defined in: [src/ink/nqtrHandler.ts:477](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/ink/nqtrHandler.ts#L477)
 
 ## Parameters
 

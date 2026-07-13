@@ -8,7 +8,7 @@
 
 > **TimeSettings** = `object`
 
-Defined in: [src/types/TimeSettings.ts:11](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/types/TimeSettings.ts#L11)
+Defined in: [src/types/TimeSettings.ts:11](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/types/TimeSettings.ts#L11)
 
 Time Settings, which can be set using timeTracker.editSettings
 
@@ -18,7 +18,7 @@ Time Settings, which can be set using timeTracker.editSettings
 
 > `optional` **dayEndTime?**: `number`
 
-Defined in: [src/types/TimeSettings.ts:21](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/types/TimeSettings.ts#L21)
+Defined in: [src/types/TimeSettings.ts:21](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/types/TimeSettings.ts#L21)
 
 Maximum time of the day
 
@@ -34,7 +34,7 @@ Maximum time of the day
 
 > `optional` **dayStartTime?**: `number`
 
-Defined in: [src/types/TimeSettings.ts:16](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/types/TimeSettings.ts#L16)
+Defined in: [src/types/TimeSettings.ts:16](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/types/TimeSettings.ts#L16)
 
 Minimum time of the day
 
@@ -50,7 +50,7 @@ Minimum time of the day
 
 > `optional` **defaultTimeSpent?**: `number`
 
-Defined in: [src/types/TimeSettings.ts:26](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/types/TimeSettings.ts#L26)
+Defined in: [src/types/TimeSettings.ts:26](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/types/TimeSettings.ts#L26)
 
 Default time spent
 
@@ -66,7 +66,7 @@ Default time spent
 
 > `optional` **getDayName?**: (`weekDayNumber`) => `string`
 
-Defined in: [src/types/TimeSettings.ts:62](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/types/TimeSettings.ts#L62)
+Defined in: [src/types/TimeSettings.ts:62](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/types/TimeSettings.ts#L62)
 
 Week days name
 
@@ -99,7 +99,7 @@ The name of the week day.
 
 > `optional` **timeSlots?**: [`ITimeStlot`](ITimeStlot.md)[]
 
-Defined in: [src/types/TimeSettings.ts:39](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/types/TimeSettings.ts#L39)
+Defined in: [src/types/TimeSettings.ts:39](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/types/TimeSettings.ts#L39)
 
 Time slots
 
@@ -125,7 +125,7 @@ Time slots
 
 > `optional` **weekendStartDay?**: `number`
 
-Defined in: [src/types/TimeSettings.ts:49](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/types/TimeSettings.ts#L49)
+Defined in: [src/types/TimeSettings.ts:49](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/types/TimeSettings.ts#L49)
 
 Weekend start day. For example, if the real life weekend starts on Saturday, then the value should be 6
 
@@ -141,7 +141,7 @@ weekLength - 1
 
 > `optional` **weekLength?**: `number`
 
-Defined in: [src/types/TimeSettings.ts:44](https://github.com/DRincs-Productions/nqtr/blob/08e4514a78064e151b4c2db0972abaf6aefff32f/src/types/TimeSettings.ts#L44)
+Defined in: [src/types/TimeSettings.ts:44](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/types/TimeSettings.ts#L44)
 
 Week length
 
