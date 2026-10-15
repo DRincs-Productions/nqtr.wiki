@@ -8,7 +8,7 @@
 
 > **values**(): [`CommitmentInterface`](../../../interfaces/CommitmentInterface.md)[]
 
-Defined in: [src/registries/RegisteredCommitments.ts:58](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/registries/RegisteredCommitments.ts#L58)
+Defined in: [src/registries/RegisteredCommitments.ts:58](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/registries/RegisteredCommitments.ts#L58)
 
 Get a list of all commitments registered.
 

@@ -8,7 +8,7 @@
 
 > **OnRunAsyncFunction** = (`props`) => `Promise`\<`any`\>
 
-Defined in: [src/types/OnRunEvent.ts:8](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/types/OnRunEvent.ts#L8)
+Defined in: [src/types/OnRunEvent.ts:28](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/types/OnRunEvent.ts#L28)
 
 ## Parameters
 

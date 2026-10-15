@@ -8,7 +8,7 @@
 
 > **has**(`id`): `boolean`
 
-Defined in: [src/registries/RegisteredLocations.ts:59](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/registries/RegisteredLocations.ts#L59)
+Defined in: [src/registries/RegisteredLocations.ts:59](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/registries/RegisteredLocations.ts#L59)
 
 Check if a location is registered.
 

@@ -6,6 +6,9 @@
 
 # Variable: navigator
 
-> `const` **navigator**: `NavigatorHandler`
+> `const` **navigator**: [`NavigatorHandlerInterface`](../interfaces/NavigatorHandlerInterface.md)
 
-Defined in: [src/handlers/index.ts:7](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/handlers/index.ts#L7)
+Defined in: [src/handlers/index.ts:16](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/handlers/index.ts#L16)
+
+The global navigator instance. It gives access to the registered maps, locations and rooms,
+and it keeps track of the room where the player currently is (saved and restored with the game state).

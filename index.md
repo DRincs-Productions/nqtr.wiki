@@ -4,7 +4,7 @@
 
 # Navigation Quest Time Routine (NQTR)
 
-![cover](https://github.com/user-attachments/assets/9b514c5c-8243-4cdd-9129-ca5e45caec62)
+![cover](https://github.com/user-attachments/assets/bf362f78-ea75-4b91-8dcb-4f8e7dbf9e9f)
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@drincs/nqtr" rel="noopener noreferrer nofollow"><img src="https://img.shields.io/npm/v/@drincs/nqtr?label=version" alt="npm version"></a>

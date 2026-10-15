@@ -8,7 +8,7 @@
 
 > **values**(): [`RoomInterface`](../../../interfaces/RoomInterface.md)[]
 
-Defined in: [src/registries/RegisteredRooms.ts:59](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/registries/RegisteredRooms.ts#L59)
+Defined in: [src/registries/RegisteredRooms.ts:59](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/registries/RegisteredRooms.ts#L59)
 
 Get a list of all rooms registered.
 

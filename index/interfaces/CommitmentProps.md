@@ -6,7 +6,7 @@
 
 # Interface: CommitmentProps
 
-Defined in: [src/interface/activity/CommitmentProps.ts:6](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/interface/activity/CommitmentProps.ts#L6)
+Defined in: [src/interface/activity/CommitmentProps.ts:6](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/activity/CommitmentProps.ts#L6)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/interface/activity/CommitmentProps.ts:6](https://github.com/DRi
 
 > `readonly` `optional` **dateScheduling?**: [`DateSchedulingInterface`](DateSchedulingInterface.md)
 
-Defined in: [src/interface/activity/CommitmentProps.ts:19](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/interface/activity/CommitmentProps.ts#L19)
+Defined in: [src/interface/activity/CommitmentProps.ts:19](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/activity/CommitmentProps.ts#L19)
 
 Used to schedule what date it will be added and removed.
 
@@ -24,7 +24,7 @@ Used to schedule what date it will be added and removed.
 
 > `optional` **disabled?**: `string` \| `boolean`
 
-Defined in: [src/interface/activity/CommitmentProps.ts:42](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/interface/activity/CommitmentProps.ts#L42)
+Defined in: [src/interface/activity/CommitmentProps.ts:42](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/activity/CommitmentProps.ts#L42)
 
 Whether is disabled. You can also pass a Pixi'VN flag name.
 If it is disabled this commitment will not be taken into consideration. So the characters will not be in the room, but will be busy with other commitments.
@@ -41,7 +41,7 @@ false
 
 > `optional` **executionType?**: [`ExecutionType`](../type-aliases/ExecutionType.md)
 
-Defined in: [src/interface/activity/CommitmentProps.ts:29](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/interface/activity/CommitmentProps.ts#L29)
+Defined in: [src/interface/activity/CommitmentProps.ts:29](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/activity/CommitmentProps.ts#L29)
 
 Execution type. If is "automatic" the onRun() runned automatically when the palayer is in the room. If is "interaction" the player must interact with the character to run the onRun() function.
 If you set "automatic" remember to remove the commitment when it is no longer needed, because otherwise it repeats itself every time.
@@ -58,7 +58,7 @@ If you set "automatic" remember to remove the commitment when it is no longer ne
 
 > `optional` **hidden?**: `string` \| `boolean`
 
-Defined in: [src/interface/activity/CommitmentProps.ts:47](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/interface/activity/CommitmentProps.ts#L47)
+Defined in: [src/interface/activity/CommitmentProps.ts:47](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/activity/CommitmentProps.ts#L47)
 
 Whether is hidden. You can also pass a Pixi'VN flag name.
 
@@ -74,7 +74,7 @@ false
 
 > `optional` **icon?**: `string`
 
-Defined in: [src/interface/activity/CommitmentProps.ts:51](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/interface/activity/CommitmentProps.ts#L51)
+Defined in: [src/interface/activity/CommitmentProps.ts:51](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/activity/CommitmentProps.ts#L51)
 
 The icon of the commitment.
 
@@ -84,7 +84,7 @@ The icon of the commitment.
 
 > `optional` **image?**: `string`
 
-Defined in: [src/interface/activity/CommitmentProps.ts:23](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/interface/activity/CommitmentProps.ts#L23)
+Defined in: [src/interface/activity/CommitmentProps.ts:23](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/activity/CommitmentProps.ts#L23)
 
 The image ofthe Commitment.
 
@@ -94,7 +94,7 @@ The image ofthe Commitment.
 
 > `optional` **name?**: `string`
 
-Defined in: [src/interface/activity/CommitmentProps.ts:11](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/interface/activity/CommitmentProps.ts#L11)
+Defined in: [src/interface/activity/CommitmentProps.ts:11](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/activity/CommitmentProps.ts#L11)
 
 The name
 
@@ -110,7 +110,7 @@ The name
 
 > `optional` **onRun?**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`CommitmentInterface`](CommitmentInterface.md)\>
 
-Defined in: [src/interface/activity/CommitmentProps.ts:36](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/interface/activity/CommitmentProps.ts#L36)
+Defined in: [src/interface/activity/CommitmentProps.ts:36](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/activity/CommitmentProps.ts#L36)
 
 Is a function that is called when the player interacts with the character.
 
@@ -132,7 +132,7 @@ undefined
 
 > `optional` **priority?**: `number`
 
-Defined in: [src/interface/activity/CommitmentProps.ts:57](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/interface/activity/CommitmentProps.ts#L57)
+Defined in: [src/interface/activity/CommitmentProps.ts:57](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/activity/CommitmentProps.ts#L57)
 
 The priority. The higher the number, the higher the priority.
 To ensure that a character is not in 2 places at the same time, if there are 2 or more valid commits at the same time and with the same character, the one with the highest priority will be chosen.
@@ -149,6 +149,6 @@ To ensure that a character is not in 2 places at the same time, if there are 2 o
 
 > `readonly` `optional` **timeSlot?**: [`TimeSchedulingInterface`](TimeSchedulingInterface.md)
 
-Defined in: [src/interface/activity/CommitmentProps.ts:15](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/interface/activity/CommitmentProps.ts#L15)
+Defined in: [src/interface/activity/CommitmentProps.ts:15](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/activity/CommitmentProps.ts#L15)
 
 Time slot in which activity/commitment will be active.

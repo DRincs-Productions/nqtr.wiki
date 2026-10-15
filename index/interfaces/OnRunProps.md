@@ -6,4 +6,22 @@
 
 # Interface: OnRunProps
 
-Defined in: [src/types/OnRunEvent.ts:1](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/types/OnRunEvent.ts#L1)
+Defined in: [src/types/OnRunEvent.ts:21](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/types/OnRunEvent.ts#L21)
+
+Object passed to the functions triggered by the system (e.g. [OnRunEvent](../type-aliases/OnRunEvent.md)),
+allowing you to customize and access properties inside them.
+
+By default it is an empty interface. You can override it in your `.d.ts` file
+(module augmentation) to specify the required properties.
+
+## Example
+
+```ts title="nqtr.d.ts"
+import "@drincs/nqtr";
+
+declare module "@drincs/nqtr" {
+    interface OnRunProps {
+        navigate: (route: string) => void;
+    }
+}
+```

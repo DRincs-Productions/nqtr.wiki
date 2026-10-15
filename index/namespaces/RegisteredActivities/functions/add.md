@@ -8,7 +8,7 @@
 
 > **add**(...`activities`): `void`
 
-Defined in: [src/registries/RegisteredActivities.ts:17](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/registries/RegisteredActivities.ts#L17)
+Defined in: [src/registries/RegisteredActivities.ts:17](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/registries/RegisteredActivities.ts#L17)
 
 Save an activity in the registered activities. If the activity already exists, it will be overwritten.
 

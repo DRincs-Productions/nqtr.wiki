@@ -8,4 +8,7 @@
 
 > `const` **timeTracker**: `TimeHandler`
 
-Defined in: [src/handlers/index.ts:6](https://github.com/DRincs-Productions/nqtr/blob/db22fe9e7612d547ff25befcc444cf095348917d/src/handlers/index.ts#L6)
+Defined in: [src/handlers/index.ts:11](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/handlers/index.ts#L11)
+
+The global time manager instance. It handles the current time and date, the week structure
+(week length, weekend, day names) and the time slots of the day.
