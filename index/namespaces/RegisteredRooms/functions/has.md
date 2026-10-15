@@ -8,7 +8,7 @@
 
 > **has**(`id`): `boolean`
 
-Defined in: [src/registries/RegisteredRooms.ts:68](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/registries/RegisteredRooms.ts#L68)
+Defined in: [src/registries/RegisteredRooms.ts:68](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/registries/RegisteredRooms.ts#L68)
 
 Check if a room is registered.
 

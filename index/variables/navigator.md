@@ -8,7 +8,7 @@
 
 > `const` **navigator**: [`NavigatorHandlerInterface`](../interfaces/NavigatorHandlerInterface.md)
 
-Defined in: [src/handlers/index.ts:16](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/handlers/index.ts#L16)
+Defined in: [src/handlers/index.ts:21](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/handlers/index.ts#L21)
 
 The global navigator instance. It gives access to the registered maps, locations and rooms,
 and it keeps track of the room where the player currently is (saved and restored with the game state).

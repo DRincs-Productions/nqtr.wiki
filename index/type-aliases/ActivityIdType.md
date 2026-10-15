@@ -8,7 +8,7 @@
 
 > **ActivityIdType** = \[keyof [`NqtrActivityIds`](../interfaces/NqtrActivityIds.md)\] *extends* \[`never`\] ? `string` : keyof [`NqtrActivityIds`](../interfaces/NqtrActivityIds.md)
 
-Defined in: [src/registries/NqtrIds.ts:40](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/registries/NqtrIds.ts#L40)
+Defined in: [src/registries/NqtrIds.ts:40](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/registries/NqtrIds.ts#L40)
 
 The type used wherever an activity ID is expected.
 

@@ -6,7 +6,7 @@
 
 # Interface: NavigatorHandlerInterface
 
-Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:7](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/navigation/NavigatorHandlerInterface.ts#L7)
+Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:7](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/interface/navigation/NavigatorHandlerInterface.ts#L7)
 
 Handler that manages the navigation system: it gives access to all the registered
 rooms, locations and maps, and keeps track of the room where the player currently is.
@@ -17,7 +17,7 @@ rooms, locations and maps, and keeps track of the room where the player currentl
 
 > `readonly` **currentLocation**: [`LocationInterface`](LocationInterface.md) \| `undefined`
 
-Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:39](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/navigation/NavigatorHandlerInterface.ts#L39)
+Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:39](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/interface/navigation/NavigatorHandlerInterface.ts#L39)
 
 The location that contains the current room, or `undefined` if there is no current room.
 
@@ -27,7 +27,7 @@ The location that contains the current room, or `undefined` if there is no curre
 
 > `readonly` **currentMap**: [`MapInterface`](MapInterface.md) \| `undefined`
 
-Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:43](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/navigation/NavigatorHandlerInterface.ts#L43)
+Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:43](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/interface/navigation/NavigatorHandlerInterface.ts#L43)
 
 The map that contains the current location, or `undefined` if there is no current room.
 
@@ -37,7 +37,7 @@ The map that contains the current location, or `undefined` if there is no curren
 
 > `readonly` **currentRoomId**: `string` \| `undefined`
 
-Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:24](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/navigation/NavigatorHandlerInterface.ts#L24)
+Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:24](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/interface/navigation/NavigatorHandlerInterface.ts#L24)
 
 The id of the room where the player currently is, read from the game storage.
 It is `undefined` if the current room has not been set yet.
@@ -48,7 +48,7 @@ It is `undefined` if the current room has not been set yet.
 
 > `readonly` **locations**: [`LocationInterface`](LocationInterface.md)[]
 
-Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:15](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/navigation/NavigatorHandlerInterface.ts#L15)
+Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:15](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/interface/navigation/NavigatorHandlerInterface.ts#L15)
 
 All the registered locations.
 
@@ -58,7 +58,7 @@ All the registered locations.
 
 > `readonly` **maps**: [`MapInterface`](MapInterface.md)[]
 
-Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:19](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/navigation/NavigatorHandlerInterface.ts#L19)
+Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:19](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/interface/navigation/NavigatorHandlerInterface.ts#L19)
 
 All the registered maps.
 
@@ -68,7 +68,7 @@ All the registered maps.
 
 > `readonly` **rooms**: [`RoomInterface`](RoomInterface.md)[]
 
-Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:11](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/navigation/NavigatorHandlerInterface.ts#L11)
+Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:11](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/interface/navigation/NavigatorHandlerInterface.ts#L11)
 
 All the registered rooms.
 
@@ -80,7 +80,7 @@ All the registered rooms.
 
 > **get** **currentRoom**(): [`RoomInterface`](RoomInterface.md) \| `undefined`
 
-Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:34](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/navigation/NavigatorHandlerInterface.ts#L34)
+Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:34](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/interface/navigation/NavigatorHandlerInterface.ts#L34)
 
 The room where the player currently is.
 Getting it returns `undefined` (and logs an error) if the current room has not been set
@@ -98,7 +98,7 @@ the change is stored and tracked as the last event.
 
 > **set** **currentRoom**(`room`): `void`
 
-Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:35](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/navigation/NavigatorHandlerInterface.ts#L35)
+Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:35](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/interface/navigation/NavigatorHandlerInterface.ts#L35)
 
 ##### Parameters
 
@@ -116,7 +116,7 @@ Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:35](https://g
 
 > **clearExpiredActivities**(): `void`
 
-Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:47](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/interface/navigation/NavigatorHandlerInterface.ts#L47)
+Defined in: [src/interface/navigation/NavigatorHandlerInterface.ts:47](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/interface/navigation/NavigatorHandlerInterface.ts#L47)
 
 Clear all the expired activities from every registered room.
 

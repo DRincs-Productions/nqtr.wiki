@@ -8,7 +8,7 @@
 
 > **clear**(): `void`
 
-Defined in: [src/registries/RegisteredActivities.ts:67](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/registries/RegisteredActivities.ts#L67)
+Defined in: [src/registries/RegisteredActivities.ts:67](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/registries/RegisteredActivities.ts#L67)
 
 Remove all registered activities.
 Primarily used by the Vite plugin to reset state between hot-module reloads.

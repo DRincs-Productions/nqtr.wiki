@@ -8,7 +8,7 @@
 
 > **OnRunEvent**\<`T`\> = (`item`, `props`) => `any` \| `Promise`\<`any`\>
 
-Defined in: [src/types/OnRunEvent.ts:26](https://github.com/DRincs-Productions/nqtr/blob/5bce310b07634c8f3edf8b008ddb3d5002a5e00d/src/types/OnRunEvent.ts#L26)
+Defined in: [src/types/OnRunEvent.ts:26](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/types/OnRunEvent.ts#L26)
 
 The function that is called when the class is runned.
 
