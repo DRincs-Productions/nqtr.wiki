@@ -6,4 +6,4 @@
 
 # Interface: NqtrMapIds
 
-Defined in: [src/registries/NqtrIds.ts:14](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/registries/NqtrIds.ts#L14)
+Defined in: [src/registries/NqtrIds.ts:14](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/registries/NqtrIds.ts#L14)

@@ -8,7 +8,7 @@
 
 > `const` **default**: `object`
 
-Defined in: [src/index.ts:20](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/index.ts#L20)
+Defined in: [src/index.ts:24](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/index.ts#L24)
 
 ## Type Declaration
 
@@ -19,6 +19,72 @@ Defined in: [src/index.ts:20](https://github.com/DRincs-Productions/nqtr/blob/35
 ### registries
 
 > **registries**: `__module`
+
+### testing
+
+> **testing**: `object`
+
+Opt-in browser testing bridge. Keep props and overrides fresh in the application.
+
+#### testing.disable
+
+> **disable**: () => `void`
+
+##### Returns
+
+`void`
+
+#### testing.enable
+
+> **enable**: (`options?`) => [`NqtrTestingAPI`](../interfaces/NqtrTestingAPI.md)
+
+##### Parameters
+
+###### options?
+
+###### windowKey?
+
+`string`
+
+##### Returns
+
+[`NqtrTestingAPI`](../interfaces/NqtrTestingAPI.md)
+
+#### testing.isEnabled
+
+> **isEnabled**: () => `boolean`
+
+##### Returns
+
+`boolean`
+
+#### testing.setActions()
+
+> **setActions**(`value`): `void`
+
+##### Parameters
+
+###### value
+
+`Partial`\<[`NqtrTestingActions`](../interfaces/NqtrTestingActions.md)\>
+
+##### Returns
+
+`void`
+
+#### testing.setProps()
+
+> **setProps**(`value`): `void`
+
+##### Parameters
+
+###### value
+
+[`OnRunProps`](../interfaces/OnRunProps.md)
+
+##### Returns
+
+`void`
 
 ### ActivityBaseModel
 

@@ -8,7 +8,7 @@
 
 > **values**(): [`LocationInterface`](../../../interfaces/LocationInterface.md)[]
 
-Defined in: [src/registries/RegisteredLocations.ts:50](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/registries/RegisteredLocations.ts#L50)
+Defined in: [src/registries/RegisteredLocations.ts:50](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/registries/RegisteredLocations.ts#L50)
 
 Get a list of all locations registered.
 

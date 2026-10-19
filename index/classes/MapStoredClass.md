@@ -6,7 +6,7 @@
 
 # Class: MapStoredClass
 
-Defined in: [src/classes/navigation/MapStoredClass.ts:7](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/classes/navigation/MapStoredClass.ts#L7)
+Defined in: [src/classes/navigation/MapStoredClass.ts:7](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/classes/navigation/MapStoredClass.ts#L7)
 
 ## Extends
 
@@ -26,7 +26,7 @@ Defined in: [src/classes/navigation/MapStoredClass.ts:7](https://github.com/DRin
 
 > **new MapStoredClass**(`id`, `activities?`): `MapStoredClass`
 
-Defined in: [src/classes/navigation/MapStoredClass.ts:11](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/classes/navigation/MapStoredClass.ts#L11)
+Defined in: [src/classes/navigation/MapStoredClass.ts:11](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/classes/navigation/MapStoredClass.ts#L11)
 
 #### Parameters
 
@@ -72,7 +72,7 @@ Is id of the stored class. is unique for this class.
 
 > **get** **activities**(): [`ActivityInterface`](../interfaces/ActivityInterface.md)[]
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:176](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/classes/navigation/NavigationAbstractClass.ts#L176)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:176](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/classes/navigation/NavigationAbstractClass.ts#L176)
 
 The activities associated with this class, filtered based on their scheduling.
 
@@ -96,7 +96,7 @@ The activities associated with this class, filtered based on their scheduling.
 
 > **get** **activitiesIds**(): `string`[]
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:69](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/classes/navigation/NavigationAbstractClass.ts#L69)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:69](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/classes/navigation/NavigationAbstractClass.ts#L69)
 
 All the ids of the activities associated with this class. Compared to [activities](../interfaces/LocationInterface.md#activities), they are not filtered based on their scheduling.
 
@@ -120,7 +120,7 @@ All the ids of the activities associated with this class. Compared to [activitie
 
 > **get** **locations**(): [`LocationInterface`](../interfaces/LocationInterface.md)[]
 
-Defined in: [src/classes/navigation/MapStoredClass.ts:15](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/classes/navigation/MapStoredClass.ts#L15)
+Defined in: [src/classes/navigation/MapStoredClass.ts:15](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/classes/navigation/MapStoredClass.ts#L15)
 
 Get all locations in the map.
 
@@ -140,7 +140,7 @@ The locations in the map.
 
 > **addActivity**(`activity`, `options?`): `void`
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:72](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/classes/navigation/NavigationAbstractClass.ts#L72)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:72](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/classes/navigation/NavigationAbstractClass.ts#L72)
 
 Connects the activity to the class.
 
@@ -174,7 +174,7 @@ The activity to connect to the class.
 
 > **clearExpiredActivities**(): `void`
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:149](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/classes/navigation/NavigationAbstractClass.ts#L149)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:149](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/classes/navigation/NavigationAbstractClass.ts#L149)
 
 Removes the useless activities.
 
@@ -272,7 +272,7 @@ Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:37
 
 > **removeActivity**(`activity`): `void`
 
-Defined in: [src/classes/navigation/NavigationAbstractClass.ts:134](https://github.com/DRincs-Productions/nqtr/blob/357efbbc4b517c088ebbe153bfa5f57576c72152/src/classes/navigation/NavigationAbstractClass.ts#L134)
+Defined in: [src/classes/navigation/NavigationAbstractClass.ts:134](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/classes/navigation/NavigationAbstractClass.ts#L134)
 
 Disconnects the activity from the class.
 
