@@ -8,7 +8,7 @@
 
 > **values**(): [`QuestInterface`](../../../interfaces/QuestInterface.md)[]
 
-Defined in: [src/registries/RegisteredQuests.ts:48](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/registries/RegisteredQuests.ts#L48)
+Defined in: [src/registries/RegisteredQuests.ts:48](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/registries/RegisteredQuests.ts#L48)
 
 Get a list of all quests registered.
 

@@ -8,7 +8,7 @@
 
 > **ITimeStlot** = `object`
 
-Defined in: [src/types/TimeSettings.ts:3](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/types/TimeSettings.ts#L3)
+Defined in: [src/types/TimeSettings.ts:3](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/types/TimeSettings.ts#L3)
 
 ## Properties
 
@@ -16,7 +16,7 @@ Defined in: [src/types/TimeSettings.ts:3](https://github.com/DRincs-Productions/
 
 > **name**: `string`
 
-Defined in: [src/types/TimeSettings.ts:4](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/types/TimeSettings.ts#L4)
+Defined in: [src/types/TimeSettings.ts:4](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/types/TimeSettings.ts#L4)
 
 ***
 
@@ -24,4 +24,4 @@ Defined in: [src/types/TimeSettings.ts:4](https://github.com/DRincs-Productions/
 
 > **startTime**: `number`
 
-Defined in: [src/types/TimeSettings.ts:5](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/types/TimeSettings.ts#L5)
+Defined in: [src/types/TimeSettings.ts:5](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/types/TimeSettings.ts#L5)

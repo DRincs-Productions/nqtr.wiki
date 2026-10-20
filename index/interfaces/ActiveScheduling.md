@@ -6,7 +6,7 @@
 
 # Interface: ActiveScheduling
 
-Defined in: [src/interface/activity/ActiveScheduling.ts:4](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/interface/activity/ActiveScheduling.ts#L4)
+Defined in: [src/interface/activity/ActiveScheduling.ts:4](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/activity/ActiveScheduling.ts#L4)
 
 ## Extended by
 
@@ -18,7 +18,7 @@ Defined in: [src/interface/activity/ActiveScheduling.ts:4](https://github.com/DR
 
 > `readonly` `optional` **dateScheduling?**: [`DateSchedulingInterface`](DateSchedulingInterface.md)
 
-Defined in: [src/interface/activity/ActiveScheduling.ts:12](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/interface/activity/ActiveScheduling.ts#L12)
+Defined in: [src/interface/activity/ActiveScheduling.ts:12](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/activity/ActiveScheduling.ts#L12)
 
 Used to schedule what date it will be added and removed.
 
@@ -28,6 +28,6 @@ Used to schedule what date it will be added and removed.
 
 > `readonly` `optional` **timeSlot?**: [`TimeSchedulingInterface`](TimeSchedulingInterface.md) \| [`TimeSchedulingInterface`](TimeSchedulingInterface.md)[]
 
-Defined in: [src/interface/activity/ActiveScheduling.ts:8](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/interface/activity/ActiveScheduling.ts#L8)
+Defined in: [src/interface/activity/ActiveScheduling.ts:8](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/activity/ActiveScheduling.ts#L8)
 
 Time slot in which activity/commitment will be active.

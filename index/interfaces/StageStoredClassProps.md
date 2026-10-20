@@ -6,7 +6,7 @@
 
 # Interface: StageStoredClassProps
 
-Defined in: [src/classes/quest/StageStoredClass.ts:8](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/classes/quest/StageStoredClass.ts#L8)
+Defined in: [src/classes/quest/StageStoredClass.ts:8](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L8)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/classes/quest/StageStoredClass.ts:8](https://github.com/DRincs-
 
 > `optional` **deltaDateRequired?**: `number`
 
-Defined in: [src/classes/quest/StageStoredClass.ts:21](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/classes/quest/StageStoredClass.ts#L21)
+Defined in: [src/classes/quest/StageStoredClass.ts:21](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L21)
 
 The number of day/date required to start the stage.
 
@@ -30,7 +30,7 @@ If the value is 3, and the previous stage ends on day 1, the stage will start on
 
 > `optional` **onEnd?**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`StageInterface`](StageInterface.md)\>
 
-Defined in: [src/classes/quest/StageStoredClass.ts:16](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/classes/quest/StageStoredClass.ts#L16)
+Defined in: [src/classes/quest/StageStoredClass.ts:16](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L16)
 
 The function that will be executed when the stage ends.
 
@@ -40,7 +40,7 @@ The function that will be executed when the stage ends.
 
 > `optional` **onStart?**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`StageInterface`](StageInterface.md)\>
 
-Defined in: [src/classes/quest/StageStoredClass.ts:12](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/classes/quest/StageStoredClass.ts#L12)
+Defined in: [src/classes/quest/StageStoredClass.ts:12](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L12)
 
 The function that will be executed when the stage starts.
 
@@ -50,7 +50,7 @@ The function that will be executed when the stage starts.
 
 > `optional` **questsRequired?**: [`QuestsRequiredType`](../type-aliases/QuestsRequiredType.md)[]
 
-Defined in: [src/classes/quest/StageStoredClass.ts:26](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/classes/quest/StageStoredClass.ts#L26)
+Defined in: [src/classes/quest/StageStoredClass.ts:26](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L26)
 
 The quests required to start the stage.
 

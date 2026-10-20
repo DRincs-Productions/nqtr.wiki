@@ -8,7 +8,7 @@
 
 > **clear**(): `void`
 
-Defined in: [src/registries/RegisteredRooms.ts:76](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/registries/RegisteredRooms.ts#L76)
+Defined in: [src/registries/RegisteredRooms.ts:76](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/registries/RegisteredRooms.ts#L76)
 
 Remove all registered rooms.
 Primarily used by the Vite plugin to reset state between hot-module reloads.

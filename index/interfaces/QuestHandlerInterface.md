@@ -6,7 +6,7 @@
 
 # Interface: QuestHandlerInterface
 
-Defined in: [src/interface/quest/QuestHandlerInterface.ts:7](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/interface/quest/QuestHandlerInterface.ts#L7)
+Defined in: [src/interface/quest/QuestHandlerInterface.ts:7](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/QuestHandlerInterface.ts#L7)
 
 Handler that manages the quests registered in the game.
 
@@ -16,7 +16,7 @@ Handler that manages the quests registered in the game.
 
 > `readonly` **completedQuests**: [`QuestInterface`](QuestInterface.md)[]
 
-Defined in: [src/interface/quest/QuestHandlerInterface.ts:23](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/interface/quest/QuestHandlerInterface.ts#L23)
+Defined in: [src/interface/quest/QuestHandlerInterface.ts:23](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/QuestHandlerInterface.ts#L23)
 
 The quests that are completed.
 
@@ -26,7 +26,7 @@ The quests that are completed.
 
 > `readonly` **failedQuests**: [`QuestInterface`](QuestInterface.md)[]
 
-Defined in: [src/interface/quest/QuestHandlerInterface.ts:27](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/interface/quest/QuestHandlerInterface.ts#L27)
+Defined in: [src/interface/quest/QuestHandlerInterface.ts:27](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/QuestHandlerInterface.ts#L27)
 
 The quests that are failed.
 
@@ -36,7 +36,7 @@ The quests that are failed.
 
 > `readonly` **inProgressQuests**: [`QuestInterface`](QuestInterface.md)[]
 
-Defined in: [src/interface/quest/QuestHandlerInterface.ts:19](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/interface/quest/QuestHandlerInterface.ts#L19)
+Defined in: [src/interface/quest/QuestHandlerInterface.ts:19](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/QuestHandlerInterface.ts#L19)
 
 The quests that are in progress.
 
@@ -46,7 +46,7 @@ The quests that are in progress.
 
 > `readonly` **notStartedQuests**: [`QuestInterface`](QuestInterface.md)[]
 
-Defined in: [src/interface/quest/QuestHandlerInterface.ts:31](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/interface/quest/QuestHandlerInterface.ts#L31)
+Defined in: [src/interface/quest/QuestHandlerInterface.ts:31](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/QuestHandlerInterface.ts#L31)
 
 The quests that are not started.
 
@@ -56,7 +56,7 @@ The quests that are not started.
 
 > `readonly` **quests**: [`QuestInterface`](QuestInterface.md)[]
 
-Defined in: [src/interface/quest/QuestHandlerInterface.ts:11](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/interface/quest/QuestHandlerInterface.ts#L11)
+Defined in: [src/interface/quest/QuestHandlerInterface.ts:11](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/QuestHandlerInterface.ts#L11)
 
 The quests registered in the game.
 
@@ -66,7 +66,7 @@ The quests registered in the game.
 
 > `readonly` **startedQuests**: [`QuestInterface`](QuestInterface.md)[]
 
-Defined in: [src/interface/quest/QuestHandlerInterface.ts:15](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/interface/quest/QuestHandlerInterface.ts#L15)
+Defined in: [src/interface/quest/QuestHandlerInterface.ts:15](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/QuestHandlerInterface.ts#L15)
 
 The quests that are started, so they are in progress or completed or failed.
 
@@ -76,7 +76,7 @@ The quests that are started, so they are in progress or completed or failed.
 
 > **find**(`id`): [`QuestInterface`](QuestInterface.md) \| `undefined`
 
-Defined in: [src/interface/quest/QuestHandlerInterface.ts:37](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/interface/quest/QuestHandlerInterface.ts#L37)
+Defined in: [src/interface/quest/QuestHandlerInterface.ts:37](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/QuestHandlerInterface.ts#L37)
 
 Get the quest by the id.
 
@@ -100,7 +100,7 @@ The quest with the id, or `undefined` if not found.
 
 > **startsStageMustBeStarted**(`props`): `Promise`\<`void`\>
 
-Defined in: [src/interface/quest/QuestHandlerInterface.ts:42](https://github.com/DRincs-Productions/nqtr/blob/d5c4aefa1884ddacb1005182ed6cf502f0b74bbd/src/interface/quest/QuestHandlerInterface.ts#L42)
+Defined in: [src/interface/quest/QuestHandlerInterface.ts:42](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/QuestHandlerInterface.ts#L42)
 
 Start the current stage of every quest whose current stage must be started automatically.
 
