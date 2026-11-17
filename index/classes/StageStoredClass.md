@@ -6,7 +6,7 @@
 
 # Class: StageStoredClass
 
-Defined in: [src/classes/quest/StageStoredClass.ts:30](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L30)
+Defined in: [src/classes/quest/StageStoredClass.ts:30](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/StageStoredClass.ts#L30)
 
 ## Extends
 
@@ -26,7 +26,7 @@ Defined in: [src/classes/quest/StageStoredClass.ts:30](https://github.com/DRincs
 
 > **new StageStoredClass**(`id`, `props?`): `StageStoredClass`
 
-Defined in: [src/classes/quest/StageStoredClass.ts:34](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L34)
+Defined in: [src/classes/quest/StageStoredClass.ts:34](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/StageStoredClass.ts#L34)
 
 #### Parameters
 
@@ -72,7 +72,7 @@ Is id of the stored class. is unique for this class.
 
 > **get** **canStart**(): `boolean`
 
-Defined in: [src/classes/quest/StageStoredClass.ts:81](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L81)
+Defined in: [src/classes/quest/StageStoredClass.ts:81](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/StageStoredClass.ts#L81)
 
 Check if the stage can start.
 
@@ -105,7 +105,7 @@ export default class Stage extends StageStoredClass {
 
 > **get** **completed**(): `boolean`
 
-Defined in: [src/classes/quest/StageStoredClass.ts:52](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L52)
+Defined in: [src/classes/quest/StageStoredClass.ts:52](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/StageStoredClass.ts#L52)
 
 Check if the flag and goals are completed.
 You can force the completion of the stage by setting the completed property to true.
@@ -140,7 +140,7 @@ export default class Stage extends StageStoredClass {
 
 > **set** **completed**(`value`): `void`
 
-Defined in: [src/classes/quest/StageStoredClass.ts:55](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L55)
+Defined in: [src/classes/quest/StageStoredClass.ts:55](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/StageStoredClass.ts#L55)
 
 Check if the flag and goals are completed.
 You can force the completion of the stage by setting the completed property to true.
@@ -189,7 +189,7 @@ export default class Stage extends StageStoredClass {
 
 > **get** **deltaDateRequired**(): `number`
 
-Defined in: [src/classes/quest/StageStoredClass.ts:122](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L122)
+Defined in: [src/classes/quest/StageStoredClass.ts:122](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/StageStoredClass.ts#L122)
 
 The number of day/date required to start the stage.
 
@@ -209,7 +209,7 @@ The number of day/date required to start the stage.
 
 > **get** **onEnd**(): [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`StageInterface`](../interfaces/StageInterface.md)\> \| `undefined`
 
-Defined in: [src/classes/quest/StageStoredClass.ts:48](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L48)
+Defined in: [src/classes/quest/StageStoredClass.ts:48](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/StageStoredClass.ts#L48)
 
 The function that will be called when the stage ends.
 
@@ -229,7 +229,7 @@ The function that will be called when the stage ends.
 
 > **get** **onStart**(): [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`StageInterface`](../interfaces/StageInterface.md)\> \| `undefined`
 
-Defined in: [src/classes/quest/StageStoredClass.ts:43](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L43)
+Defined in: [src/classes/quest/StageStoredClass.ts:43](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/StageStoredClass.ts#L43)
 
 The function that will be called when the stage starts.
 
@@ -249,7 +249,7 @@ The function that will be called when the stage starts.
 
 > **get** **questsRequired**(): [`QuestsRequiredType`](../type-aliases/QuestsRequiredType.md)[]
 
-Defined in: [src/classes/quest/StageStoredClass.ts:127](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L127)
+Defined in: [src/classes/quest/StageStoredClass.ts:127](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/StageStoredClass.ts#L127)
 
 The list of quests required to start the stage.
 
@@ -269,7 +269,7 @@ The list of quests required to start the stage.
 
 > **get** **startDate**(): `number` \| `undefined`
 
-Defined in: [src/classes/quest/StageStoredClass.ts:73](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L73)
+Defined in: [src/classes/quest/StageStoredClass.ts:73](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/StageStoredClass.ts#L73)
 
 The date when the stage starts.
 
@@ -289,7 +289,7 @@ The date when the stage starts.
 
 > **get** **started**(): `boolean`
 
-Defined in: [src/classes/quest/StageStoredClass.ts:59](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L59)
+Defined in: [src/classes/quest/StageStoredClass.ts:59](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/StageStoredClass.ts#L59)
 
 If the stage is started.
 
@@ -301,7 +301,7 @@ If the stage is started.
 
 > **set** **started**(`value`): `void`
 
-Defined in: [src/classes/quest/StageStoredClass.ts:62](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L62)
+Defined in: [src/classes/quest/StageStoredClass.ts:62](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/StageStoredClass.ts#L62)
 
 If the stage is started.
 
@@ -371,7 +371,7 @@ this.id
 
 > **inizialize**(): `void`
 
-Defined in: [src/classes/quest/StageStoredClass.ts:103](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L103)
+Defined in: [src/classes/quest/StageStoredClass.ts:103](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/StageStoredClass.ts#L103)
 
 #### Returns
 
@@ -445,7 +445,7 @@ The value to set. If is undefined, the property will be removed from the storage
 
 > **start**(`props`): `Promise`\<`void`\>
 
-Defined in: [src/classes/quest/StageStoredClass.ts:110](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/classes/quest/StageStoredClass.ts#L110)
+Defined in: [src/classes/quest/StageStoredClass.ts:110](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/StageStoredClass.ts#L110)
 
 The function that will be called when the stage starts.
 

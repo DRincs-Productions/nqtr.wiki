@@ -6,7 +6,7 @@
 
 # Interface: StageProps
 
-Defined in: [src/interface/quest/StageProps.ts:5](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/StageProps.ts#L5)
+Defined in: [src/interface/quest/StageProps.ts:5](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/interface/quest/StageProps.ts#L5)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/interface/quest/StageProps.ts:5](https://github.com/DRincs-Prod
 
 > `optional` **adviceDescription?**: `string`
 
-Defined in: [src/interface/quest/StageProps.ts:25](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/StageProps.ts#L25)
+Defined in: [src/interface/quest/StageProps.ts:25](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/interface/quest/StageProps.ts#L25)
 
 The advice description of the stage.
 
@@ -30,7 +30,7 @@ The advice description of the stage.
 
 > `optional` **deltaDateRequired?**: `number`
 
-Defined in: [src/interface/quest/StageProps.ts:34](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/StageProps.ts#L34)
+Defined in: [src/interface/quest/StageProps.ts:34](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/interface/quest/StageProps.ts#L34)
 
 The number of day/date required to start the stage.
 
@@ -46,7 +46,7 @@ If the value is 3, and the previous stage ends on date 1, the stage will start o
 
 > `optional` **description?**: `string`
 
-Defined in: [src/interface/quest/StageProps.ts:20](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/StageProps.ts#L20)
+Defined in: [src/interface/quest/StageProps.ts:20](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/interface/quest/StageProps.ts#L20)
 
 The description of the stage.
 
@@ -62,7 +62,7 @@ The description of the stage.
 
 > `optional` **flags?**: `StageFlags`[]
 
-Defined in: [src/interface/quest/StageProps.ts:10](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/StageProps.ts#L10)
+Defined in: [src/interface/quest/StageProps.ts:10](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/interface/quest/StageProps.ts#L10)
 
 The flags of the stage.
 
@@ -78,7 +78,7 @@ The flags of the stage.
 
 > `optional` **flagsRequired?**: `StageFlags`[]
 
-Defined in: [src/interface/quest/StageProps.ts:39](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/StageProps.ts#L39)
+Defined in: [src/interface/quest/StageProps.ts:39](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/interface/quest/StageProps.ts#L39)
 
 The flags required to start the stage.
 
@@ -94,7 +94,7 @@ The flags required to start the stage.
 
 > `optional` **image?**: `string`
 
-Defined in: [src/interface/quest/StageProps.ts:29](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/StageProps.ts#L29)
+Defined in: [src/interface/quest/StageProps.ts:29](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/interface/quest/StageProps.ts#L29)
 
 The image of the stage.
 
@@ -104,7 +104,7 @@ The image of the stage.
 
 > `optional` **name?**: `string`
 
-Defined in: [src/interface/quest/StageProps.ts:15](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/StageProps.ts#L15)
+Defined in: [src/interface/quest/StageProps.ts:15](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/interface/quest/StageProps.ts#L15)
 
 The name of the stage.
 
@@ -120,7 +120,7 @@ The name of the stage.
 
 > `optional` **onEnd?**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`StageInterface`](StageInterface.md)\>
 
-Defined in: [src/interface/quest/StageProps.ts:57](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/StageProps.ts#L57)
+Defined in: [src/interface/quest/StageProps.ts:57](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/interface/quest/StageProps.ts#L57)
 
 The function that will be executed when the stage ends.
 
@@ -130,7 +130,7 @@ The function that will be executed when the stage ends.
 
 > `optional` **onStart?**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`StageInterface`](StageInterface.md)\>
 
-Defined in: [src/interface/quest/StageProps.ts:53](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/StageProps.ts#L53)
+Defined in: [src/interface/quest/StageProps.ts:53](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/interface/quest/StageProps.ts#L53)
 
 The function that will be executed when the stage starts.
 
@@ -140,7 +140,7 @@ The function that will be executed when the stage starts.
 
 > `optional` **questsRequired?**: [`QuestsRequiredType`](../type-aliases/QuestsRequiredType.md)[]
 
-Defined in: [src/interface/quest/StageProps.ts:44](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/StageProps.ts#L44)
+Defined in: [src/interface/quest/StageProps.ts:44](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/interface/quest/StageProps.ts#L44)
 
 The quests required to start the stage.
 
@@ -156,7 +156,7 @@ The quests required to start the stage.
 
 > `optional` **requestDescriptionToStart?**: `string`
 
-Defined in: [src/interface/quest/StageProps.ts:49](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/interface/quest/StageProps.ts#L49)
+Defined in: [src/interface/quest/StageProps.ts:49](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/interface/quest/StageProps.ts#L49)
 
 The description to request to start the stage.
 

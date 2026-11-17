@@ -8,7 +8,7 @@
 
 > **get**(`id`): [`ActivityInterface`](../../../interfaces/ActivityInterface.md) \| `undefined`
 
-Defined in: [src/registries/RegisteredActivities.ts:32](https://github.com/DRincs-Productions/nqtr/blob/2a388160e173dbee4577b96ebd63be923d890899/src/registries/RegisteredActivities.ts#L32)
+Defined in: [src/registries/RegisteredActivities.ts:32](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/registries/RegisteredActivities.ts#L32)
 
 Get an activity by its id.
 
