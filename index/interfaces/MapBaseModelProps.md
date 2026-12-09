@@ -6,7 +6,7 @@
 
 # Interface: MapBaseModelProps
 
-Defined in: [src/interface/navigation/MapBaseModelProps.ts:3](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/MapBaseModelProps.ts#L3)
+Defined in: [src/interface/navigation/MapBaseModelProps.ts:3](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/MapBaseModelProps.ts#L3)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/interface/navigation/MapBaseModelProps.ts:3](https://github.com
 
 > `optional` **activities?**: (`string` \| [`ActivityInterface`](ActivityInterface.md))[]
 
-Defined in: [src/interface/navigation/MapBaseModelProps.ts:18](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/MapBaseModelProps.ts#L18)
+Defined in: [src/interface/navigation/MapBaseModelProps.ts:18](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/MapBaseModelProps.ts#L18)
 
 The activities that are available in this map.
 
@@ -30,7 +30,7 @@ The activities that are available in this map.
 
 > `optional` **image?**: `string`
 
-Defined in: [src/interface/navigation/MapBaseModelProps.ts:13](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/MapBaseModelProps.ts#L13)
+Defined in: [src/interface/navigation/MapBaseModelProps.ts:13](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/MapBaseModelProps.ts#L13)
 
 The image of the map.
 
@@ -46,7 +46,7 @@ undefined
 
 > `optional` **name?**: `string`
 
-Defined in: [src/interface/navigation/MapBaseModelProps.ts:8](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/MapBaseModelProps.ts#L8)
+Defined in: [src/interface/navigation/MapBaseModelProps.ts:8](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/MapBaseModelProps.ts#L8)
 
 The name
 

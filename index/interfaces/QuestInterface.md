@@ -6,7 +6,7 @@
 
 # Interface: QuestInterface
 
-Defined in: [src/interface/quest/QuestInterface.ts:5](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L5)
+Defined in: [src/interface/quest/QuestInterface.ts:5](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L5)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/interface/quest/QuestInterface.ts:5](https://github.com/DRincs-
 
 > `readonly` **completed**: `boolean`
 
-Defined in: [src/interface/quest/QuestInterface.ts:40](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L40)
+Defined in: [src/interface/quest/QuestInterface.ts:40](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L40)
 
 If the quest is completed.
 
@@ -32,7 +32,7 @@ If the quest is completed.
 
 > `readonly` `optional` **currentStage?**: [`StageInterface`](StageInterface.md)
 
-Defined in: [src/interface/quest/QuestInterface.ts:25](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L25)
+Defined in: [src/interface/quest/QuestInterface.ts:25](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L25)
 
 The current stage.
 
@@ -46,7 +46,7 @@ The current stage.
 
 > `optional` **currentStageIndex?**: `number`
 
-Defined in: [src/interface/quest/QuestInterface.ts:20](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L20)
+Defined in: [src/interface/quest/QuestInterface.ts:20](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L20)
 
 The index of the current stage.
 
@@ -60,7 +60,7 @@ The index of the current stage.
 
 > `readonly` **currentStageMustStart**: `boolean`
 
-Defined in: [src/interface/quest/QuestInterface.ts:91](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L91)
+Defined in: [src/interface/quest/QuestInterface.ts:91](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L91)
 
 If the current stage must start. It is true if the current stage is not started, can start and not completed.
 
@@ -74,7 +74,7 @@ If the current stage must start. It is true if the current stage is not started,
 
 > `readonly` **failed**: `boolean`
 
-Defined in: [src/interface/quest/QuestInterface.ts:45](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L45)
+Defined in: [src/interface/quest/QuestInterface.ts:45](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L45)
 
 If the quest is failed.
 
@@ -88,7 +88,7 @@ If the quest is failed.
 
 > `readonly` **id**: `string`
 
-Defined in: [src/interface/quest/QuestInterface.ts:11](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L11)
+Defined in: [src/interface/quest/QuestInterface.ts:11](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L11)
 
 The id of the quest.
 
@@ -102,7 +102,7 @@ The id of the quest.
 
 > `readonly` **inProgress**: `boolean`
 
-Defined in: [src/interface/quest/QuestInterface.ts:35](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L35)
+Defined in: [src/interface/quest/QuestInterface.ts:35](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L35)
 
 If the quest is started and not completed and not failed.
 
@@ -116,7 +116,7 @@ If the quest is started and not completed and not failed.
 
 > `readonly` `optional` **onContinue?**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<`QuestInterface`\>
 
-Defined in: [src/interface/quest/QuestInterface.ts:55](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L55)
+Defined in: [src/interface/quest/QuestInterface.ts:55](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L55)
 
 The function that will be called when the quest goes to the next stage.
 
@@ -130,7 +130,7 @@ The function that will be called when the quest goes to the next stage.
 
 > `readonly` `optional` **onStart?**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<`QuestInterface`\>
 
-Defined in: [src/interface/quest/QuestInterface.ts:50](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L50)
+Defined in: [src/interface/quest/QuestInterface.ts:50](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L50)
 
 The function that will be called when the quest starts.
 
@@ -144,7 +144,7 @@ The function that will be called when the quest starts.
 
 > `readonly` **stages**: [`StageInterface`](StageInterface.md)[]
 
-Defined in: [src/interface/quest/QuestInterface.ts:15](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L15)
+Defined in: [src/interface/quest/QuestInterface.ts:15](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L15)
 
 The stages of the quest.
 
@@ -158,7 +158,7 @@ The stages of the quest.
 
 > `readonly` **started**: `boolean`
 
-Defined in: [src/interface/quest/QuestInterface.ts:30](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L30)
+Defined in: [src/interface/quest/QuestInterface.ts:30](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L30)
 
 If the quest is started.
 
@@ -172,7 +172,7 @@ If the quest is started.
 
 > **advanceIfCompleted**(`props`): `Promise`\<`boolean`\>
 
-Defined in: [src/interface/quest/QuestInterface.ts:70](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L70)
+Defined in: [src/interface/quest/QuestInterface.ts:70](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L70)
 
 Go to the next stage if the current stage is completed.
 If you want to force the change of stage, use [advanceUnconditionally](#advanceunconditionally).
@@ -201,7 +201,7 @@ true if the stage was changed, false otherwise.
 
 > **advanceUnconditionally**(`props`): `Promise`\<`boolean`\>
 
-Defined in: [src/interface/quest/QuestInterface.ts:86](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L86)
+Defined in: [src/interface/quest/QuestInterface.ts:86](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L86)
 
 Ignore the completed state of the current stage and go to the next stage without checking if the current stage is completed.
 If you want to go to the next stage only if the current stage is completed, use [advanceIfCompleted](#advanceifcompleted).
@@ -230,7 +230,7 @@ returns true if the stage was changed, false otherwise.
 
 > **continue**(`props`): `Promise`\<`boolean`\>
 
-Defined in: [src/interface/quest/QuestInterface.ts:78](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L78)
+Defined in: [src/interface/quest/QuestInterface.ts:78](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L78)
 
 Complete the current stage and go to the next stage with [advanceUnconditionally](#advanceunconditionally).
 If you want to go to the next stage only if the current stage is completed, use [advanceIfCompleted](#advanceifcompleted).
@@ -259,7 +259,7 @@ true if the stage was changed, false otherwise.
 
 > **start**(`props`): `Promise`\<`void`\>
 
-Defined in: [src/interface/quest/QuestInterface.ts:62](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L62)
+Defined in: [src/interface/quest/QuestInterface.ts:62](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L62)
 
 Start the quest.
 
@@ -285,7 +285,7 @@ The properties for the start stage. If you not want to pass any property, you ca
 
 > **startCurrentStage**(`props`): `Promise`\<`void`\>
 
-Defined in: [src/interface/quest/QuestInterface.ts:97](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/quest/QuestInterface.ts#L97)
+Defined in: [src/interface/quest/QuestInterface.ts:97](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/quest/QuestInterface.ts#L97)
 
 Start the current stage. This is a system function, do not use it directly.
 

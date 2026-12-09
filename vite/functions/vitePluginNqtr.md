@@ -8,7 +8,7 @@
 
 > **vitePluginNqtr**(`options?`): `Plugin`
 
-Defined in: [src/vite/index.ts:222](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/vite/index.ts#L222)
+Defined in: [src/vite/index.ts:222](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/vite/index.ts#L222)
 
 Creates a Vite plugin that generates TypeScript declaration files with
 compile-time–safe ID types for all six NQTR entity registries:

@@ -8,7 +8,7 @@
 
 > **get**(`id`): [`CommitmentInterface`](../../../interfaces/CommitmentInterface.md) \| `undefined`
 
-Defined in: [src/registries/RegisteredCommitments.ts:41](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/registries/RegisteredCommitments.ts#L41)
+Defined in: [src/registries/RegisteredCommitments.ts:41](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/registries/RegisteredCommitments.ts#L41)
 
 Get a commitment by its id.
 

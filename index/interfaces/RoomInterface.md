@@ -6,7 +6,7 @@
 
 # Interface: RoomInterface
 
-Defined in: [src/interface/navigation/RoomInterface.ts:8](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomInterface.ts#L8)
+Defined in: [src/interface/navigation/RoomInterface.ts:8](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomInterface.ts#L8)
 
 ## Extends
 
@@ -18,7 +18,7 @@ Defined in: [src/interface/navigation/RoomInterface.ts:8](https://github.com/DRi
 
 > **activities**: [`ActivityInterface`](ActivityInterface.md)[]
 
-Defined in: [src/interface/navigation/NavigationAbstractClass.ts:31](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/NavigationAbstractClass.ts#L31)
+Defined in: [src/interface/navigation/NavigationAbstractClass.ts:31](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/NavigationAbstractClass.ts#L31)
 
 The activities associated with this class, filtered based on their scheduling.
 
@@ -32,7 +32,7 @@ The activities associated with this class, filtered based on their scheduling.
 
 > `readonly` **activitiesIds**: `string`[]
 
-Defined in: [src/interface/navigation/NavigationAbstractClass.ts:27](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/NavigationAbstractClass.ts#L27)
+Defined in: [src/interface/navigation/NavigationAbstractClass.ts:27](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/NavigationAbstractClass.ts#L27)
 
 All the ids of the activities associated with this class. Compared to [activities](LocationInterface.md#activities), they are not filtered based on their scheduling.
 
@@ -46,7 +46,7 @@ All the ids of the activities associated with this class. Compared to [activitie
 
 > `readonly` **automaticFunctions**: [`OnRunAsyncFunction`](../type-aliases/OnRunAsyncFunction.md)[]
 
-Defined in: [src/interface/navigation/RoomInterface.ts:46](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomInterface.ts#L46)
+Defined in: [src/interface/navigation/RoomInterface.ts:46](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomInterface.ts#L46)
 
 Get the functions that will be executed when the room is visited.
 
@@ -60,7 +60,7 @@ Get the functions that will be executed when the room is visited.
 
 > `readonly` **characters**: `CharacterInterface`[]
 
-Defined in: [src/interface/navigation/RoomInterface.ts:42](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomInterface.ts#L42)
+Defined in: [src/interface/navigation/RoomInterface.ts:42](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomInterface.ts#L42)
 
 Get the characters in the room.
 
@@ -74,7 +74,7 @@ Get the characters in the room.
 
 > `readonly` **id**: `string`
 
-Defined in: [src/interface/navigation/RoomInterface.ts:14](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomInterface.ts#L14)
+Defined in: [src/interface/navigation/RoomInterface.ts:14](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomInterface.ts#L14)
 
 The id of the room.
 
@@ -88,7 +88,7 @@ The id of the room.
 
 > `readonly` **location**: [`LocationInterface`](LocationInterface.md)
 
-Defined in: [src/interface/navigation/RoomInterface.ts:18](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomInterface.ts#L18)
+Defined in: [src/interface/navigation/RoomInterface.ts:18](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomInterface.ts#L18)
 
 The location where the room is.
 
@@ -102,7 +102,7 @@ The location where the room is.
 
 > `readonly` **routine**: [`CommitmentInterface`](CommitmentInterface.md)[]
 
-Defined in: [src/interface/navigation/RoomInterface.ts:38](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomInterface.ts#L38)
+Defined in: [src/interface/navigation/RoomInterface.ts:38](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomInterface.ts#L38)
 
 Get the character commitments of the room.
 
@@ -116,7 +116,7 @@ Get the character commitments of the room.
 
 > **addActivity**(`activity`, `options?`): `void`
 
-Defined in: [src/interface/navigation/NavigationAbstractClass.ts:13](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/NavigationAbstractClass.ts#L13)
+Defined in: [src/interface/navigation/NavigationAbstractClass.ts:13](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/NavigationAbstractClass.ts#L13)
 
 Connects the activity to the class.
 
@@ -146,7 +146,7 @@ The activity to connect to the class.
 
 > **addCommitment**(`commitment`, `options?`): `void`
 
-Defined in: [src/interface/navigation/RoomInterface.ts:25](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomInterface.ts#L25)
+Defined in: [src/interface/navigation/RoomInterface.ts:25](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomInterface.ts#L25)
 
 Connects the commitment to the class.
 
@@ -176,7 +176,7 @@ The commitment to connect to the class.
 
 > **clearExpiredActivities**(): `void`
 
-Defined in: [src/interface/navigation/NavigationAbstractClass.ts:23](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/NavigationAbstractClass.ts#L23)
+Defined in: [src/interface/navigation/NavigationAbstractClass.ts:23](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/NavigationAbstractClass.ts#L23)
 
 Removes the useless activities.
 
@@ -262,7 +262,7 @@ Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-BDpKUOTf.d.ts:37
 
 > **removeActivity**(`activity`): `void`
 
-Defined in: [src/interface/navigation/NavigationAbstractClass.ts:19](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/NavigationAbstractClass.ts#L19)
+Defined in: [src/interface/navigation/NavigationAbstractClass.ts:19](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/NavigationAbstractClass.ts#L19)
 
 Disconnects the activity from the class.
 
@@ -288,7 +288,7 @@ The activity to disconnect from the class.
 
 > **removeCommitment**(`commitment`): `void`
 
-Defined in: [src/interface/navigation/RoomInterface.ts:34](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomInterface.ts#L34)
+Defined in: [src/interface/navigation/RoomInterface.ts:34](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomInterface.ts#L34)
 
 Disconnects the commitment from the class.
 

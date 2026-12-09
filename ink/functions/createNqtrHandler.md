@@ -8,7 +8,7 @@
 
 > **createNqtrHandler**(`options?`): `void`
 
-Defined in: [src/ink/nqtrHandler.ts:90](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/ink/nqtrHandler.ts#L90)
+Defined in: [src/ink/nqtrHandler.ts:90](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/ink/nqtrHandler.ts#L90)
 
 Registers all NQTR-specific Ink hashtag command handlers for managing rooms, time, date,
 activities, routines, and quests. Supports commands like `enter room`, `set time`, `set date`,

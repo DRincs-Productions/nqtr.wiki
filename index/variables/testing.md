@@ -8,7 +8,7 @@
 
 > `const` **testing**: `object`
 
-Defined in: [src/testing.ts:138](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L138)
+Defined in: [src/testing.ts:138](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/testing.ts#L138)
 
 Opt-in browser testing bridge. Keep props and overrides fresh in the application.
 

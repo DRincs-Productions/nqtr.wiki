@@ -6,7 +6,7 @@
 
 # Interface: OnRunProps
 
-Defined in: [src/types/OnRunEvent.ts:21](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/types/OnRunEvent.ts#L21)
+Defined in: [src/types/OnRunEvent.ts:21](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/types/OnRunEvent.ts#L21)
 
 Object passed to the functions triggered by the system (e.g. [OnRunEvent](../type-aliases/OnRunEvent.md)),
 allowing you to customize and access properties inside them.

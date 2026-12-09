@@ -8,7 +8,7 @@
 
 > **add**(...`quests`): `void`
 
-Defined in: [src/registries/RegisteredQuests.ts:17](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/registries/RegisteredQuests.ts#L17)
+Defined in: [src/registries/RegisteredQuests.ts:17](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/registries/RegisteredQuests.ts#L17)
 
 Save a quest in the registered quests. If the quest already exists, it will be overwritten.
 

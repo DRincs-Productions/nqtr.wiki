@@ -6,7 +6,7 @@
 
 # Interface: RoomBaseModelProps
 
-Defined in: [src/interface/navigation/RoomBaseModelProps.ts:8](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomBaseModelProps.ts#L8)
+Defined in: [src/interface/navigation/RoomBaseModelProps.ts:8](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomBaseModelProps.ts#L8)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [src/interface/navigation/RoomBaseModelProps.ts:8](https://github.co
 
 > `optional` **activities?**: (`string` \| [`ActivityInterface`](ActivityInterface.md))[]
 
-Defined in: [src/interface/navigation/RoomBaseModelProps.ts:23](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomBaseModelProps.ts#L23)
+Defined in: [src/interface/navigation/RoomBaseModelProps.ts:23](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomBaseModelProps.ts#L23)
 
 The activities that are available in this room.
 
@@ -30,7 +30,7 @@ The activities that are available in this room.
 
 > `optional` **disabled?**: `string` \| `boolean`
 
-Defined in: [src/interface/navigation/RoomBaseModelProps.ts:33](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomBaseModelProps.ts#L33)
+Defined in: [src/interface/navigation/RoomBaseModelProps.ts:33](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomBaseModelProps.ts#L33)
 
 Whether is disabled. You can also pass a Pixi'VN flag name.
 
@@ -46,7 +46,7 @@ false
 
 > `optional` **hidden?**: `string` \| `boolean`
 
-Defined in: [src/interface/navigation/RoomBaseModelProps.ts:38](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomBaseModelProps.ts#L38)
+Defined in: [src/interface/navigation/RoomBaseModelProps.ts:38](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomBaseModelProps.ts#L38)
 
 Whether is hidden. You can also pass a Pixi'VN flag name.
 
@@ -62,7 +62,7 @@ false
 
 > `optional` **icon?**: `string`
 
-Defined in: [src/interface/navigation/RoomBaseModelProps.ts:43](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomBaseModelProps.ts#L43)
+Defined in: [src/interface/navigation/RoomBaseModelProps.ts:43](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomBaseModelProps.ts#L43)
 
 The icon of the room.
 
@@ -78,7 +78,7 @@ undefined
 
 > `optional` **image?**: `string`
 
-Defined in: [src/interface/navigation/RoomBaseModelProps.ts:18](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomBaseModelProps.ts#L18)
+Defined in: [src/interface/navigation/RoomBaseModelProps.ts:18](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomBaseModelProps.ts#L18)
 
 The image of the room.
 
@@ -94,7 +94,7 @@ undefined
 
 > `optional` **name?**: `string`
 
-Defined in: [src/interface/navigation/RoomBaseModelProps.ts:13](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomBaseModelProps.ts#L13)
+Defined in: [src/interface/navigation/RoomBaseModelProps.ts:13](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomBaseModelProps.ts#L13)
 
 The name
 
@@ -110,7 +110,7 @@ The name
 
 > `optional` **routine?**: (`string` \| [`CommitmentInterface`](CommitmentInterface.md))[]
 
-Defined in: [src/interface/navigation/RoomBaseModelProps.ts:28](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/interface/navigation/RoomBaseModelProps.ts#L28)
+Defined in: [src/interface/navigation/RoomBaseModelProps.ts:28](https://github.com/DRincs-Productions/nqtr/blob/656decf9efa4689203d8fafae58231fd930a2b64/src/interface/navigation/RoomBaseModelProps.ts#L28)
 
 The routine of the room, it is an array of commitments that are executed in the room. You can also add commitments during the game session, but this property is useful to set the initial routine of the room.
 
