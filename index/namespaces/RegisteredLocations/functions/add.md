@@ -8,7 +8,7 @@
 
 > **add**(...`locations`): `void`
 
-Defined in: [src/registries/RegisteredLocations.ts:17](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/registries/RegisteredLocations.ts#L17)
+Defined in: [src/registries/RegisteredLocations.ts:17](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/registries/RegisteredLocations.ts#L17)
 
 Save a location in the registered locations. If the location already exists, it will be overwritten.
 

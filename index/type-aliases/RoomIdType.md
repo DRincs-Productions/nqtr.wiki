@@ -8,7 +8,7 @@
 
 > **RoomIdType** = \[keyof [`NqtrRoomIds`](../interfaces/NqtrRoomIds.md)\] *extends* \[`never`\] ? `string` : keyof [`NqtrRoomIds`](../interfaces/NqtrRoomIds.md)
 
-Defined in: [src/registries/NqtrIds.ts:99](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/registries/NqtrIds.ts#L99)
+Defined in: [src/registries/NqtrIds.ts:99](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/registries/NqtrIds.ts#L99)
 
 The type used wherever a room ID is expected.
 

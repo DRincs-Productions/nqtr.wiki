@@ -8,7 +8,7 @@
 
 > **add**(...`rooms`): `void`
 
-Defined in: [src/registries/RegisteredRooms.ts:20](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/registries/RegisteredRooms.ts#L20)
+Defined in: [src/registries/RegisteredRooms.ts:20](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/registries/RegisteredRooms.ts#L20)
 
 Save a room in the registered rooms, and their location and map if they are not already registered.
 If the room already exists, it will be overwritten.

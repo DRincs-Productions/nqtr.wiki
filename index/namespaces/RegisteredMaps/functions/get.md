@@ -8,7 +8,7 @@
 
 > **get**(`id`): [`MapInterface`](../../../interfaces/MapInterface.md) \| `undefined`
 
-Defined in: [src/registries/RegisteredMaps.ts:32](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/registries/RegisteredMaps.ts#L32)
+Defined in: [src/registries/RegisteredMaps.ts:32](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/registries/RegisteredMaps.ts#L32)
 
 Get a map by its id.
 

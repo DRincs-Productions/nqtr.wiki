@@ -6,7 +6,7 @@
 
 # Interface: NqtrTestingAPI
 
-Defined in: [src/testing.ts:128](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L128)
+Defined in: [src/testing.ts:128](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L128)
 
 Direct reads return registered domain objects; no React hook or cache is involved.
 
@@ -20,7 +20,7 @@ Direct reads return registered domain objects; no React hook or cache is involve
 
 > **addActivity**(`roomId`, `activityId`): `Promise`\<`void`\>
 
-Defined in: [src/testing.ts:15](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L15)
+Defined in: [src/testing.ts:15](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L15)
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [src/testing.ts:15](https://github.com/DRincs-Productions/nqtr/blob/
 
 > **addCommitment**(`roomId`, `commitmentId`): `Promise`\<`void`\>
 
-Defined in: [src/testing.ts:17](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L17)
+Defined in: [src/testing.ts:17](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L17)
 
 #### Parameters
 
@@ -72,7 +72,7 @@ Defined in: [src/testing.ts:17](https://github.com/DRincs-Productions/nqtr/blob/
 
 > **continueQuest**(`questId`): `Promise`\<`boolean`\>
 
-Defined in: [src/testing.ts:22](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L22)
+Defined in: [src/testing.ts:22](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L22)
 
 #### Parameters
 
@@ -94,7 +94,7 @@ Defined in: [src/testing.ts:22](https://github.com/DRincs-Productions/nqtr/blob/
 
 > **getActivities**(): [`ActivityInterface`](ActivityInterface.md)[]
 
-Defined in: [src/testing.ts:131](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L131)
+Defined in: [src/testing.ts:131](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L131)
 
 #### Returns
 
@@ -106,7 +106,7 @@ Defined in: [src/testing.ts:131](https://github.com/DRincs-Productions/nqtr/blob
 
 > **getCommitments**(): [`CommitmentInterface`](CommitmentInterface.md)[]
 
-Defined in: [src/testing.ts:132](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L132)
+Defined in: [src/testing.ts:132](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L132)
 
 #### Returns
 
@@ -118,7 +118,7 @@ Defined in: [src/testing.ts:132](https://github.com/DRincs-Productions/nqtr/blob
 
 > **getCurrentRoom**(): [`RoomInterface`](RoomInterface.md) \| `undefined`
 
-Defined in: [src/testing.ts:129](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L129)
+Defined in: [src/testing.ts:129](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L129)
 
 #### Returns
 
@@ -130,7 +130,7 @@ Defined in: [src/testing.ts:129](https://github.com/DRincs-Productions/nqtr/blob
 
 > **getQuests**(): [`QuestInterface`](QuestInterface.md)[]
 
-Defined in: [src/testing.ts:134](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L134)
+Defined in: [src/testing.ts:134](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L134)
 
 #### Returns
 
@@ -142,7 +142,7 @@ Defined in: [src/testing.ts:134](https://github.com/DRincs-Productions/nqtr/blob
 
 > **getRooms**(): [`RoomInterface`](RoomInterface.md)[]
 
-Defined in: [src/testing.ts:130](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L130)
+Defined in: [src/testing.ts:130](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L130)
 
 #### Returns
 
@@ -154,7 +154,7 @@ Defined in: [src/testing.ts:130](https://github.com/DRincs-Productions/nqtr/blob
 
 > **getRoutine**(): [`CommitmentInterface`](CommitmentInterface.md)[]
 
-Defined in: [src/testing.ts:133](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L133)
+Defined in: [src/testing.ts:133](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L133)
 
 #### Returns
 
@@ -166,7 +166,7 @@ Defined in: [src/testing.ts:133](https://github.com/DRincs-Productions/nqtr/blob
 
 > **goToRoom**(`roomId`): `Promise`\<`void`\>
 
-Defined in: [src/testing.ts:12](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L12)
+Defined in: [src/testing.ts:12](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L12)
 
 #### Parameters
 
@@ -188,7 +188,7 @@ Defined in: [src/testing.ts:12](https://github.com/DRincs-Productions/nqtr/blob/
 
 > **increaseDate**(`days`, `hour?`): `Promise`\<`void`\>
 
-Defined in: [src/testing.ts:14](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L14)
+Defined in: [src/testing.ts:14](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L14)
 
 #### Parameters
 
@@ -214,7 +214,7 @@ Defined in: [src/testing.ts:14](https://github.com/DRincs-Productions/nqtr/blob/
 
 > **increaseTime**(`amount`): `Promise`\<`void`\>
 
-Defined in: [src/testing.ts:13](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L13)
+Defined in: [src/testing.ts:13](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L13)
 
 #### Parameters
 
@@ -236,7 +236,7 @@ Defined in: [src/testing.ts:13](https://github.com/DRincs-Productions/nqtr/blob/
 
 > **removeActivity**(`roomId`, `activityId`): `Promise`\<`void`\>
 
-Defined in: [src/testing.ts:16](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L16)
+Defined in: [src/testing.ts:16](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L16)
 
 #### Parameters
 
@@ -262,7 +262,7 @@ Defined in: [src/testing.ts:16](https://github.com/DRincs-Productions/nqtr/blob/
 
 > **removeRoutine**(`commitmentId`): `Promise`\<`void`\>
 
-Defined in: [src/testing.ts:18](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L18)
+Defined in: [src/testing.ts:18](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L18)
 
 #### Parameters
 
@@ -284,7 +284,7 @@ Defined in: [src/testing.ts:18](https://github.com/DRincs-Productions/nqtr/blob/
 
 > **runActivity**(`activityId`): `Promise`\<`unknown`\>
 
-Defined in: [src/testing.ts:19](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L19)
+Defined in: [src/testing.ts:19](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L19)
 
 #### Parameters
 
@@ -306,7 +306,7 @@ Defined in: [src/testing.ts:19](https://github.com/DRincs-Productions/nqtr/blob/
 
 > **runCommitment**(`commitmentId`): `Promise`\<`unknown`\>
 
-Defined in: [src/testing.ts:20](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L20)
+Defined in: [src/testing.ts:20](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L20)
 
 #### Parameters
 
@@ -328,7 +328,7 @@ Defined in: [src/testing.ts:20](https://github.com/DRincs-Productions/nqtr/blob/
 
 > **startQuest**(`questId`): `Promise`\<`void`\>
 
-Defined in: [src/testing.ts:21](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/testing.ts#L21)
+Defined in: [src/testing.ts:21](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/testing.ts#L21)
 
 #### Parameters
 

@@ -6,7 +6,7 @@
 
 # Class: CommitmentStoredClass
 
-Defined in: [src/classes/activity/CommitmentStoredClass.ts:41](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/CommitmentStoredClass.ts#L41)
+Defined in: [src/classes/activity/CommitmentStoredClass.ts:41](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/CommitmentStoredClass.ts#L41)
 
 ## Extends
 
@@ -26,7 +26,7 @@ Defined in: [src/classes/activity/CommitmentStoredClass.ts:41](https://github.co
 
 > **new CommitmentStoredClass**(`id`, `characters`, `onRun`, `props`): `CommitmentStoredClass`
 
-Defined in: [src/classes/activity/CommitmentStoredClass.ts:45](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/CommitmentStoredClass.ts#L45)
+Defined in: [src/classes/activity/CommitmentStoredClass.ts:45](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/CommitmentStoredClass.ts#L45)
 
 #### Parameters
 
@@ -60,7 +60,7 @@ Defined in: [src/classes/activity/CommitmentStoredClass.ts:45](https://github.co
 
 > `protected` `readonly` **\_onRun**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`CommitmentInterface`](../interfaces/CommitmentInterface.md)\>
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:19](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityStoredClass.ts#L19)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:19](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityStoredClass.ts#L19)
 
 #### Inherited from
 
@@ -72,7 +72,7 @@ Defined in: [src/classes/activity/ActivityStoredClass.ts:19](https://github.com/
 
 > `readonly` **characters**: `CharacterInterface`[]
 
-Defined in: [src/classes/activity/CommitmentStoredClass.ts:72](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/CommitmentStoredClass.ts#L72)
+Defined in: [src/classes/activity/CommitmentStoredClass.ts:72](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/CommitmentStoredClass.ts#L72)
 
 The character or characters that are in the commitment and so in the room.
 
@@ -86,7 +86,7 @@ The character or characters that are in the commitment and so in the room.
 
 > `readonly` **id**: `string`
 
-Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:41
+Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-BDpKUOTf.d.ts:41
 
 Is id of the stored class. is unique for this class.
 
@@ -104,7 +104,7 @@ Is id of the stored class. is unique for this class.
 
 > `optional` **runOptions?**: `CommitmentRunOptions`
 
-Defined in: [src/classes/activity/CommitmentStoredClass.ts:111](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/CommitmentStoredClass.ts#L111)
+Defined in: [src/classes/activity/CommitmentStoredClass.ts:111](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/CommitmentStoredClass.ts#L111)
 
 Options for [run](#run).
 
@@ -116,7 +116,7 @@ Options for [run](#run).
 
 > **get** **dateScheduling**(): [`DateSchedulingInterface`](../interfaces/DateSchedulingInterface.md) \| `undefined`
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:34](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityStoredClass.ts#L34)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:34](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityStoredClass.ts#L34)
 
 Used to schedule what date it will be added and removed.
 
@@ -140,7 +140,7 @@ Used to schedule what date it will be added and removed.
 
 > **get** **executionType**(): [`ExecutionType`](../type-aliases/ExecutionType.md)
 
-Defined in: [src/classes/activity/CommitmentStoredClass.ts:74](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/CommitmentStoredClass.ts#L74)
+Defined in: [src/classes/activity/CommitmentStoredClass.ts:74](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/CommitmentStoredClass.ts#L74)
 
 Execution type. If is "automatic" the onRun() runned automatically when the palayer is in the room. If is "interaction" the player must interact with the character to run the onRun() function.
 If you set "automatic" remember to remove the commitment when it is no longer needed, because otherwise it repeats itself every time.
@@ -153,7 +153,7 @@ If you set "automatic" remember to remove the commitment when it is no longer ne
 
 > **set** **executionType**(`value`): `void`
 
-Defined in: [src/classes/activity/CommitmentStoredClass.ts:77](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/CommitmentStoredClass.ts#L77)
+Defined in: [src/classes/activity/CommitmentStoredClass.ts:77](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/CommitmentStoredClass.ts#L77)
 
 Execution type. If is "automatic" the onRun() runned automatically when the palayer is in the room. If is "interaction" the player must interact with the character to run the onRun() function.
 If you set "automatic" remember to remove the commitment when it is no longer needed, because otherwise it repeats itself every time.
@@ -180,7 +180,7 @@ If you set "automatic" remember to remove the commitment when it is no longer ne
 
 > **get** **expired**(): `boolean`
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:48](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityStoredClass.ts#L48)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:48](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityStoredClass.ts#L48)
 
 Whether the activity/commitment is a deadline, so it will then be removed or hidden.
 
@@ -206,7 +206,7 @@ It **depends only on the date**, not the time. So if you set { dateScheduling: {
 
 > **get** **priority**(): `number`
 
-Defined in: [src/classes/activity/CommitmentStoredClass.ts:81](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/CommitmentStoredClass.ts#L81)
+Defined in: [src/classes/activity/CommitmentStoredClass.ts:81](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/CommitmentStoredClass.ts#L81)
 
 The priority. The higher the number, the higher the priority.
 To ensure that a character is not in 2 places at the same time, if there are 2 or more valid commits at the same time and with the same character, the one with the highest priority will be chosen.
@@ -219,7 +219,7 @@ To ensure that a character is not in 2 places at the same time, if there are 2 o
 
 > **set** **priority**(`value`): `void`
 
-Defined in: [src/classes/activity/CommitmentStoredClass.ts:84](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/CommitmentStoredClass.ts#L84)
+Defined in: [src/classes/activity/CommitmentStoredClass.ts:84](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/CommitmentStoredClass.ts#L84)
 
 The priority. The higher the number, the higher the priority.
 To ensure that a character is not in 2 places at the same time, if there are 2 or more valid commits at the same time and with the same character, the one with the highest priority will be chosen.
@@ -246,7 +246,7 @@ To ensure that a character is not in 2 places at the same time, if there are 2 o
 
 > **get** **run**(): (`props`, `options?`) => `Promise`\<`any`\>
 
-Defined in: [src/classes/activity/CommitmentStoredClass.ts:120](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/CommitmentStoredClass.ts#L120)
+Defined in: [src/classes/activity/CommitmentStoredClass.ts:120](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/CommitmentStoredClass.ts#L120)
 
 Executes the commitment's `onRun` callback.
 
@@ -270,7 +270,7 @@ Executes the commitment's `onRun` callback.
 
 > **get** **timeSlot**(): [`TimeSchedulingInterface`](../interfaces/TimeSchedulingInterface.md) \| [`TimeSchedulingInterface`](../interfaces/TimeSchedulingInterface.md)[] \| `undefined`
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:29](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityStoredClass.ts#L29)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:29](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityStoredClass.ts#L29)
 
 Time slot in which activity/commitment will be active.
 
@@ -292,7 +292,7 @@ Time slot in which activity/commitment will be active.
 
 > `protected` **addTempHistoryItem**(): `Promise`\<`void`\>
 
-Defined in: [src/classes/activity/CommitmentStoredClass.ts:87](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/CommitmentStoredClass.ts#L87)
+Defined in: [src/classes/activity/CommitmentStoredClass.ts:87](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/CommitmentStoredClass.ts#L87)
 
 #### Returns
 
@@ -308,7 +308,7 @@ Defined in: [src/classes/activity/CommitmentStoredClass.ts:87](https://github.co
 
 > `protected` **getStorageProperty**\<`T`\>(`propertyName`, `idToUse?`): `T` \| `undefined`
 
-Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:56
+Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-BDpKUOTf.d.ts:55
 
 Get a property from the storage.
 
@@ -354,7 +354,7 @@ this.id
 
 > **isActive**(`options?`): `boolean`
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:55](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityStoredClass.ts#L55)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:55](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityStoredClass.ts#L55)
 
 Whether the activity/commitment is active, so it will be shown in the routine and can be runned.
 
@@ -384,7 +384,7 @@ The options to check if the activity/commitment is active.
 
 > `protected` **migrateOldStorage**(`oldCategoryId?`): `void`
 
-Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:37
+Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-BDpKUOTf.d.ts:37
 
 #### Parameters
 
@@ -404,19 +404,11 @@ Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:37
 
 ### setStorageProperty()
 
-> `protected` **setStorageProperty**\<`T`\>(`propertyName`, `value`): `void`
+> `protected` **setStorageProperty**(`propertyName`, `value`): `void`
 
-Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:49
+Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-BDpKUOTf.d.ts:48
 
 Update a property in the storage.
-
-#### Type Parameters
-
-##### T
-
-`T`
-
-The type of the value to set. (Deprecated, it is not necessary to specify the type of the value, it will be inferred from the value)
 
 #### Parameters
 

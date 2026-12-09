@@ -9,4 +9,3 @@
 ## Functions
 
 - [createNqtrHandler](functions/createNqtrHandler.md)
-- [~~nqtrHandler~~](functions/nqtrHandler.md)

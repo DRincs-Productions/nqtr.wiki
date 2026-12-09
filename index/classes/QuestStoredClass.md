@@ -6,7 +6,7 @@
 
 # Class: QuestStoredClass
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:25](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L25)
+Defined in: [src/classes/quest/QuestStoredClass.ts:21](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L21)
 
 ## Extends
 
@@ -26,7 +26,7 @@ Defined in: [src/classes/quest/QuestStoredClass.ts:25](https://github.com/DRincs
 
 > **new QuestStoredClass**(`id`, `_stages`, `props?`): `QuestStoredClass`
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:29](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L29)
+Defined in: [src/classes/quest/QuestStoredClass.ts:25](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L25)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [src/classes/quest/QuestStoredClass.ts:29](https://github.com/DRincs
 
 > `readonly` **id**: `string`
 
-Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:41
+Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-BDpKUOTf.d.ts:41
 
 Is id of the stored class. is unique for this class.
 
@@ -76,7 +76,7 @@ Is id of the stored class. is unique for this class.
 
 > **get** **completed**(): `boolean`
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:62](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L62)
+Defined in: [src/classes/quest/QuestStoredClass.ts:58](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L58)
 
 If the quest is completed.
 
@@ -96,7 +96,7 @@ If the quest is completed.
 
 > **get** **currentStage**(): [`StageInterface`](../interfaces/StageInterface.md) \| `undefined`
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:50](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L50)
+Defined in: [src/classes/quest/QuestStoredClass.ts:46](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L46)
 
 The current stage.
 
@@ -116,7 +116,7 @@ The current stage.
 
 > **get** **currentStageIndex**(): `number` \| `undefined`
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:43](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L43)
+Defined in: [src/classes/quest/QuestStoredClass.ts:39](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L39)
 
 The index of the current stage.
 
@@ -128,7 +128,7 @@ The index of the current stage.
 
 > **set** **currentStageIndex**(`value`): `void`
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:46](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L46)
+Defined in: [src/classes/quest/QuestStoredClass.ts:42](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L42)
 
 The index of the current stage.
 
@@ -154,7 +154,7 @@ The index of the current stage.
 
 > **get** **currentStageMustStart**(): `boolean`
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:188](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L188)
+Defined in: [src/classes/quest/QuestStoredClass.ts:163](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L163)
 
 If the current stage must start. It is true if the current stage is not started, can start and not completed.
 
@@ -174,7 +174,7 @@ If the current stage must start. It is true if the current stage is not started,
 
 > **get** **failed**(): `boolean`
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:79](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L79)
+Defined in: [src/classes/quest/QuestStoredClass.ts:75](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L75)
 
 If the quest is failed.
 
@@ -186,7 +186,7 @@ If the quest is failed.
 
 > **set** **failed**(`value`): `void`
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:82](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L82)
+Defined in: [src/classes/quest/QuestStoredClass.ts:78](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L78)
 
 If the quest is failed.
 
@@ -212,7 +212,7 @@ If the quest is failed.
 
 > **get** **inProgress**(): `boolean`
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:69](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L69)
+Defined in: [src/classes/quest/QuestStoredClass.ts:65](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L65)
 
 If the quest is started and not completed and not failed.
 
@@ -232,7 +232,7 @@ If the quest is started and not completed and not failed.
 
 > **get** **onContinue**(): [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`QuestInterface`](../interfaces/QuestInterface.md)\> \| `undefined`
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:92](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L92)
+Defined in: [src/classes/quest/QuestStoredClass.ts:88](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L88)
 
 The function that will be called when the quest goes to the next stage.
 
@@ -246,35 +246,13 @@ The function that will be called when the quest goes to the next stage.
 
 ***
 
-### onNextStage
-
-#### Get Signature
-
-> **get** **onNextStage**(): [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`QuestInterface`](../interfaces/QuestInterface.md)\> \| `undefined`
-
-Defined in: [src/classes/quest/QuestStoredClass.ts:95](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L95)
-
-##### Deprecated
-
-Use [onContinue](../interfaces/QuestInterface.md#oncontinue) instead. The function that will be called when the quest goes to the next stage.
-
-##### Returns
-
-[`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`QuestInterface`](../interfaces/QuestInterface.md)\> \| `undefined`
-
-#### Implementation of
-
-`QuestBaseInternalInterface.onNextStage`
-
-***
-
 ### onStart
 
 #### Get Signature
 
 > **get** **onStart**(): [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`QuestInterface`](../interfaces/QuestInterface.md)\> \| `undefined`
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:87](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L87)
+Defined in: [src/classes/quest/QuestStoredClass.ts:83](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L83)
 
 The function that will be called when the quest starts.
 
@@ -294,7 +272,7 @@ The function that will be called when the quest starts.
 
 > **get** **stages**(): [`StageInterface`](../interfaces/StageInterface.md)[]
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:39](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L39)
+Defined in: [src/classes/quest/QuestStoredClass.ts:35](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L35)
 
 The stages of the quest.
 
@@ -314,7 +292,7 @@ The stages of the quest.
 
 > **get** **started**(): `boolean`
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:58](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L58)
+Defined in: [src/classes/quest/QuestStoredClass.ts:54](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L54)
 
 If the quest is started.
 
@@ -332,7 +310,7 @@ If the quest is started.
 
 > **advanceIfCompleted**(`props`): `Promise`\<`boolean`\>
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:124](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L124)
+Defined in: [src/classes/quest/QuestStoredClass.ts:111](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L111)
 
 Go to the next stage if the current stage is completed.
 If you want to force the change of stage, use [advanceUnconditionally](../interfaces/QuestInterface.md#advanceunconditionally).
@@ -361,7 +339,7 @@ true if the stage was changed, false otherwise.
 
 > **advanceUnconditionally**(`props`): `Promise`\<`boolean`\>
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:161](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L161)
+Defined in: [src/classes/quest/QuestStoredClass.ts:136](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L136)
 
 Ignore the completed state of the current stage and go to the next stage without checking if the current stage is completed.
 If you want to go to the next stage only if the current stage is completed, use [advanceIfCompleted](../interfaces/QuestInterface.md#advanceifcompleted).
@@ -390,7 +368,7 @@ returns true if the stage was changed, false otherwise.
 
 > **continue**(`props`): `Promise`\<`boolean`\>
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:145](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L145)
+Defined in: [src/classes/quest/QuestStoredClass.ts:126](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L126)
 
 Complete the current stage and go to the next stage with [advanceUnconditionally](../interfaces/QuestInterface.md#advanceunconditionally).
 If you want to go to the next stage only if the current stage is completed, use [advanceIfCompleted](../interfaces/QuestInterface.md#advanceifcompleted).
@@ -415,33 +393,11 @@ true if the stage was changed, false otherwise.
 
 ***
 
-### ~~forceGoNext()~~
-
-> **forceGoNext**(`props`): `Promise`\<`boolean`\>
-
-Defined in: [src/classes/quest/QuestStoredClass.ts:158](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L158)
-
-#### Parameters
-
-##### props
-
-[`OnRunProps`](../interfaces/OnRunProps.md)
-
-#### Returns
-
-`Promise`\<`boolean`\>
-
-#### Deprecated
-
-Use [advanceUnconditionally](#advanceunconditionally) instead.
-
-***
-
 ### getStorageProperty()
 
 > `protected` **getStorageProperty**\<`T`\>(`propertyName`, `idToUse?`): `T` \| `undefined`
 
-Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:56
+Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-BDpKUOTf.d.ts:55
 
 Get a property from the storage.
 
@@ -483,55 +439,11 @@ this.id
 
 ***
 
-### ~~goNext()~~
-
-> **goNext**(`props`): `Promise`\<`boolean`\>
-
-Defined in: [src/classes/quest/QuestStoredClass.ts:142](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L142)
-
-#### Parameters
-
-##### props
-
-[`OnRunProps`](../interfaces/OnRunProps.md)
-
-#### Returns
-
-`Promise`\<`boolean`\>
-
-#### Deprecated
-
-Use [continue](#continue) instead.
-
-***
-
-### ~~goNextIfCompleted()~~
-
-> **goNextIfCompleted**(`props`): `Promise`\<`boolean`\>
-
-Defined in: [src/classes/quest/QuestStoredClass.ts:121](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L121)
-
-#### Parameters
-
-##### props
-
-[`OnRunProps`](../interfaces/OnRunProps.md)
-
-#### Returns
-
-`Promise`\<`boolean`\>
-
-#### Deprecated
-
-Use [advanceIfCompleted](#advanceifcompleted) instead.
-
-***
-
 ### migrateOldStorage()
 
 > `protected` **migrateOldStorage**(`oldCategoryId?`): `void`
 
-Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:37
+Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-BDpKUOTf.d.ts:37
 
 #### Parameters
 
@@ -551,19 +463,11 @@ Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:37
 
 ### setStorageProperty()
 
-> `protected` **setStorageProperty**\<`T`\>(`propertyName`, `value`): `void`
+> `protected` **setStorageProperty**(`propertyName`, `value`): `void`
 
-Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:49
+Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-BDpKUOTf.d.ts:48
 
 Update a property in the storage.
-
-#### Type Parameters
-
-##### T
-
-`T`
-
-The type of the value to set. (Deprecated, it is not necessary to specify the type of the value, it will be inferred from the value)
 
 #### Parameters
 
@@ -593,7 +497,7 @@ The value to set. If is undefined, the property will be removed from the storage
 
 > **start**(`props`): `Promise`\<`void`\>
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:99](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L99)
+Defined in: [src/classes/quest/QuestStoredClass.ts:92](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L92)
 
 Start the quest.
 
@@ -619,7 +523,7 @@ The properties for the start stage. If you not want to pass any property, you ca
 
 > **startCurrentStage**(`props`): `Promise`\<`void`\>
 
-Defined in: [src/classes/quest/QuestStoredClass.ts:196](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/quest/QuestStoredClass.ts#L196)
+Defined in: [src/classes/quest/QuestStoredClass.ts:171](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/quest/QuestStoredClass.ts#L171)
 
 Start the current stage. This is a system function, do not use it directly.
 

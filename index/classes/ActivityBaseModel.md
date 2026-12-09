@@ -6,7 +6,7 @@
 
 # Class: ActivityBaseModel
 
-Defined in: [src/classes/activity/ActivityBaseModel.ts:31](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityBaseModel.ts#L31)
+Defined in: [src/classes/activity/ActivityBaseModel.ts:31](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityBaseModel.ts#L31)
 
 The activity model. It is used to create an activity.
 
@@ -44,7 +44,7 @@ export const nap = new ActivityModel("nap",
 
 > **new ActivityBaseModel**(`id`, `onRun`, `props`): `ActivityBaseModel`
 
-Defined in: [src/classes/activity/ActivityBaseModel.ts:37](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityBaseModel.ts#L37)
+Defined in: [src/classes/activity/ActivityBaseModel.ts:37](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityBaseModel.ts#L37)
 
 #### Parameters
 
@@ -80,7 +80,7 @@ The activity properties.
 
 > `protected` `readonly` **\_onRun**: [`OnRunEvent`](../type-aliases/OnRunEvent.md)\<[`ActivityInterface`](../interfaces/ActivityInterface.md)\>
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:19](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityStoredClass.ts#L19)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:19](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityStoredClass.ts#L19)
 
 #### Inherited from
 
@@ -92,7 +92,7 @@ Defined in: [src/classes/activity/ActivityStoredClass.ts:19](https://github.com/
 
 > `readonly` **id**: `string`
 
-Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:41
+Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-BDpKUOTf.d.ts:41
 
 Is id of the stored class. is unique for this class.
 
@@ -108,7 +108,7 @@ Is id of the stored class. is unique for this class.
 
 > **get** **dateScheduling**(): [`DateSchedulingInterface`](../interfaces/DateSchedulingInterface.md) \| `undefined`
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:34](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityStoredClass.ts#L34)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:34](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityStoredClass.ts#L34)
 
 Used to schedule what date it will be added and removed.
 
@@ -128,7 +128,7 @@ Used to schedule what date it will be added and removed.
 
 > **get** **disabled**(): `boolean`
 
-Defined in: [src/classes/activity/ActivityBaseModel.ts:63](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityBaseModel.ts#L63)
+Defined in: [src/classes/activity/ActivityBaseModel.ts:63](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityBaseModel.ts#L63)
 
 Whether is disabled. If it is a string, it is a Pixi'VN flag name.
 
@@ -140,7 +140,7 @@ Whether is disabled. If it is a string, it is a Pixi'VN flag name.
 
 > **set** **disabled**(`value`): `void`
 
-Defined in: [src/classes/activity/ActivityBaseModel.ts:70](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityBaseModel.ts#L70)
+Defined in: [src/classes/activity/ActivityBaseModel.ts:70](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityBaseModel.ts#L70)
 
 ##### Parameters
 
@@ -160,7 +160,7 @@ Defined in: [src/classes/activity/ActivityBaseModel.ts:70](https://github.com/DR
 
 > **get** **expired**(): `boolean`
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:48](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityStoredClass.ts#L48)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:48](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityStoredClass.ts#L48)
 
 Whether the activity/commitment is a deadline, so it will then be removed or hidden.
 
@@ -182,7 +182,7 @@ It **depends only on the date**, not the time. So if you set { dateScheduling: {
 
 > **get** **hidden**(): `boolean`
 
-Defined in: [src/classes/activity/ActivityBaseModel.ts:78](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityBaseModel.ts#L78)
+Defined in: [src/classes/activity/ActivityBaseModel.ts:78](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityBaseModel.ts#L78)
 
 Whether is hidden. If it is a string, it is a Pixi'VN flag name.
 
@@ -194,7 +194,7 @@ Whether is hidden. If it is a string, it is a Pixi'VN flag name.
 
 > **set** **hidden**(`value`): `void`
 
-Defined in: [src/classes/activity/ActivityBaseModel.ts:85](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityBaseModel.ts#L85)
+Defined in: [src/classes/activity/ActivityBaseModel.ts:85](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityBaseModel.ts#L85)
 
 ##### Parameters
 
@@ -214,7 +214,7 @@ Defined in: [src/classes/activity/ActivityBaseModel.ts:85](https://github.com/DR
 
 > **get** **icon**(): `string` \| `undefined`
 
-Defined in: [src/classes/activity/ActivityBaseModel.ts:93](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityBaseModel.ts#L93)
+Defined in: [src/classes/activity/ActivityBaseModel.ts:93](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityBaseModel.ts#L93)
 
 The icon of the activity.
 
@@ -230,7 +230,7 @@ The icon of the activity.
 
 > **get** **name**(): `string`
 
-Defined in: [src/classes/activity/ActivityBaseModel.ts:52](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityBaseModel.ts#L52)
+Defined in: [src/classes/activity/ActivityBaseModel.ts:52](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityBaseModel.ts#L52)
 
 The name of the activity.
 
@@ -242,7 +242,7 @@ The name of the activity.
 
 > **set** **name**(`value`): `void`
 
-Defined in: [src/classes/activity/ActivityBaseModel.ts:55](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityBaseModel.ts#L55)
+Defined in: [src/classes/activity/ActivityBaseModel.ts:55](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityBaseModel.ts#L55)
 
 ##### Parameters
 
@@ -262,7 +262,7 @@ Defined in: [src/classes/activity/ActivityBaseModel.ts:55](https://github.com/DR
 
 > **get** **run**(): [`OnRunAsyncFunction`](../type-aliases/OnRunAsyncFunction.md)
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:41](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityStoredClass.ts#L41)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:41](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityStoredClass.ts#L41)
 
 The function that is called when the activity/commitment is runned.
 
@@ -282,7 +282,7 @@ The function that is called when the activity/commitment is runned.
 
 > **get** **timeSlot**(): [`TimeSchedulingInterface`](../interfaces/TimeSchedulingInterface.md) \| [`TimeSchedulingInterface`](../interfaces/TimeSchedulingInterface.md)[] \| `undefined`
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:29](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityStoredClass.ts#L29)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:29](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityStoredClass.ts#L29)
 
 Time slot in which activity/commitment will be active.
 
@@ -300,7 +300,7 @@ Time slot in which activity/commitment will be active.
 
 > `protected` **addTempHistoryItem**(): `Promise`\<`void`\>
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:38](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityStoredClass.ts#L38)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:38](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityStoredClass.ts#L38)
 
 #### Returns
 
@@ -316,7 +316,7 @@ Defined in: [src/classes/activity/ActivityStoredClass.ts:38](https://github.com/
 
 > `protected` **getStorageProperty**\<`T`\>(`propertyName`, `idToUse?`): `T` \| `undefined`
 
-Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:56
+Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-BDpKUOTf.d.ts:55
 
 Get a property from the storage.
 
@@ -362,7 +362,7 @@ this.id
 
 > **isActive**(`options?`): `boolean`
 
-Defined in: [src/classes/activity/ActivityStoredClass.ts:55](https://github.com/DRincs-Productions/nqtr/blob/edd7b9b82a8c180c06f026afd52a6332d831e96f/src/classes/activity/ActivityStoredClass.ts#L55)
+Defined in: [src/classes/activity/ActivityStoredClass.ts:55](https://github.com/DRincs-Productions/nqtr/blob/ef59b7d5708c0cc83987ac20a6a228001e4d08db/src/classes/activity/ActivityStoredClass.ts#L55)
 
 Whether the activity/commitment is active, so it will be shown in the routine and can be runned.
 
@@ -388,7 +388,7 @@ The options to check if the activity/commitment is active.
 
 > `protected` **migrateOldStorage**(`oldCategoryId?`): `void`
 
-Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:37
+Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-BDpKUOTf.d.ts:37
 
 #### Parameters
 
@@ -408,19 +408,11 @@ Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:37
 
 ### setStorageProperty()
 
-> `protected` **setStorageProperty**\<`T`\>(`propertyName`, `value`): `void`
+> `protected` **setStorageProperty**(`propertyName`, `value`): `void`
 
-Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-uMifeNzV.d.ts:49
+Defined in: node\_modules/@drincs/pixi-vn/dist/StoredClassModel-BDpKUOTf.d.ts:48
 
 Update a property in the storage.
-
-#### Type Parameters
-
-##### T
-
-`T`
-
-The type of the value to set. (Deprecated, it is not necessary to specify the type of the value, it will be inferred from the value)
 
 #### Parameters
 
